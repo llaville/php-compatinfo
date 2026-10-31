@@ -15,10 +15,10 @@
                 },
                 "options": {
                     "colors": "always",
-                    "config-file": "./phpunit.xml.dist",
+                    "config-file": "{$ENV|value-of:XDG_CONFIG_HOME}/phpunit.xml.dist",
                     "package-require": [
                         "phpunit/phpunit",
-                        "^10.5 || ^11.5 || ^12.5 || ^13.5"
+                        "^12.5 || ^13.5"
                     ]
                 }
             }
