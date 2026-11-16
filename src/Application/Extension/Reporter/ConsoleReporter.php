@@ -194,7 +194,7 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
             }
             foreach ($base as $id => $version) {
                 if (
-                    !in_array(substr($id, -3), array('min', 'max', 'all'))
+                    !in_array(substr($id, -3), ['min', 'max', 'all'])
                     || 'arg.max' == $id
                 ) {
                     continue;
