@@ -11,22 +11,13 @@ return (new PhpCsFixer\Config())
     // use default @link https://www.php-fig.org/per/coding-style/
     ->setRules([
         '@PER-CS' => true,
-        'blank_line_after_opening_tag' => true,
-        'trailing_comma_in_multiline' => false,
-        'no_extra_blank_lines' => false,
-        'blank_lines_before_namespace' => false,
-        'blank_line_between_import_groups' => false,
         'single_line_empty_body' => false,
-        'array_syntax' => false,
-        'ternary_operator_spaces' => false,
-        'single_space_around_construct' => false,
-        'operator_linebreak' => false,
-        'ordered_class_elements' => false,
+        'no_extra_blank_lines' => false, // because conflict with `blank_line_between_import_groups` rule (set to true)
     ])
     // default source code to scan
     ->setFinder(
         PhpCsFixer\Finder::create()
             ->exclude('fixtures')
-            ->in([$projectDir . '/src/', $projectDir . '/resources', $projectDir . '/tests/'])
+            ->in([$projectDir . '/src/', $projectDir . '/resources', $projectDir . '/tests/']),
     )
 ;
