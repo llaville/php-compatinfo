@@ -65,8 +65,8 @@ final class ConditionalCodeSniff extends SniffAbstract
         }
         /** @var Node\Expr\FuncCall $node */
 
-        $versions =
-            $this->references->find(
+        $versions
+            = $this->references->find(
                 'functions',
                 (string) $node->name,
                 (in_array('args', $node->getSubNodeNames()) ? count($node->args) : 0),
