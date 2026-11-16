@@ -30,7 +30,7 @@ final class DiagnoseCommand extends AbstractCommand implements CommandInterface
 {
     use PrintDiagnose;
 
-    public const NAME = 'diagnose';
+    public const string NAME = 'diagnose';
 
     private EntityManagerInterface $entityManager;
 

@@ -30,7 +30,7 @@ use Generator;
 final class FiberSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA81 = 'CA8109';
+    private const string CA81 = 'CA8109';
 
     public function getRules(): Generator
     {

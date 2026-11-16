@@ -28,7 +28,7 @@ use Generator;
 final class AllowDynamicPropertiesAttributeSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA82 = 'CA8204';
+    private const string CA82 = 'CA8204';
 
     public function getRules(): Generator
     {

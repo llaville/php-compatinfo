@@ -29,7 +29,7 @@ use Generator;
 final class EnumerationSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA81 = 'CA8101';
+    private const string CA81 = 'CA8101';
 
     public function getRules(): Generator
     {

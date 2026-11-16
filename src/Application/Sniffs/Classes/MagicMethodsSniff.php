@@ -30,9 +30,9 @@ use function implode;
 final class MagicMethodsSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA51 = 'CA5101';
-    private const CA53 = 'CA5301';
-    private const CA56 = 'CA5601';
+    private const string CA51 = 'CA5101';
+    private const string CA53 = 'CA5301';
+    private const string CA56 = 'CA5601';
     /** @var string[] */
     private array $mm503;
     /** @var string[] */

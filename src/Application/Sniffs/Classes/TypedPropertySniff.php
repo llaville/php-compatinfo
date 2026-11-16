@@ -30,7 +30,7 @@ use Generator;
 final class TypedPropertySniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA74 = 'CA7401';
+    private const string CA74 = 'CA7401';
 
     /**
      * @inheritdoc

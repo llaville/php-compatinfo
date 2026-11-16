@@ -28,7 +28,7 @@ use Generator;
 final class GotoSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA53 = 'CA5303';
+    private const string CA53 = 'CA5303';
 
     /**
      * @inheritDoc

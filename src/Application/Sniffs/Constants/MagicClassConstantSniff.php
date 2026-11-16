@@ -29,7 +29,7 @@ use function strcasecmp;
 final class MagicClassConstantSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA55 = 'CA5501';
+    private const string CA55 = 'CA5501';
 
     /**
      * @inheritDoc

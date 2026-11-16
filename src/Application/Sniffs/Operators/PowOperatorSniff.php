@@ -30,7 +30,7 @@ use Generator;
 final class PowOperatorSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA56 = 'CA5602';
+    private const string CA56 = 'CA5602';
 
     /**
      * @inheritDoc

@@ -28,7 +28,7 @@ use Generator;
 final class SensitiveParameterAttributeSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA82 = 'CA8205';
+    private const string CA82 = 'CA8205';
 
     public function getRules(): Generator
     {

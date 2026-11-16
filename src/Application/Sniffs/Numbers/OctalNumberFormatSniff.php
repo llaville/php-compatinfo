@@ -30,7 +30,7 @@ use Generator;
 final class OctalNumberFormatSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA81 = 'CA8108';
+    private const string CA81 = 'CA8108';
     /** @var array<int, mixed> */
     private array $tokens;
 

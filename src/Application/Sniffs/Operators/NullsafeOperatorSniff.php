@@ -29,7 +29,7 @@ use Generator;
 final class NullsafeOperatorSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8005';
+    private const string CA80 = 'CA8005';
 
     public function getRules(): Generator
     {

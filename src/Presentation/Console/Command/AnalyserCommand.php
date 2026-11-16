@@ -30,7 +30,7 @@ use function sprintf;
  */
 final class AnalyserCommand extends AbstractCommand implements CommandInterface
 {
-    public const NAME = 'analyser:run';
+    public const string NAME = 'analyser:run';
 
     protected function configure(): void
     {

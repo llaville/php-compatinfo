@@ -31,8 +31,8 @@ use Generator;
 final class ClassMemberAccessSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA54 = 'CA5404';
-    private const CA70 = 'CA7004';
+    private const string CA54 = 'CA5404';
+    private const string CA70 = 'CA7004';
 
     /**
      * @inheritDoc

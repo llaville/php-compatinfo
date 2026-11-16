@@ -29,7 +29,7 @@ use Generator;
 final class AnonymousClassSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA70 = 'CA7009';
+    private const string CA70 = 'CA7009';
 
     /**
      * Process this sniff only on this scope.

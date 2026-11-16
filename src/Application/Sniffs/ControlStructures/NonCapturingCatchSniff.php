@@ -29,7 +29,7 @@ use Generator;
 final class NonCapturingCatchSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8007';
+    private const string CA80 = 'CA8007';
 
     public function getRules(): Generator
     {

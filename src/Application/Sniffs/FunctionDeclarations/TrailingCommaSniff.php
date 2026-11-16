@@ -34,7 +34,7 @@ use function count;
 final class TrailingCommaSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8006';
+    private const string CA80 = 'CA8006';
     /** @var array<int, mixed> */
     private array $tokens;
 

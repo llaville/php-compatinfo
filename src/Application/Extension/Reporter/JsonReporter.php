@@ -23,7 +23,7 @@ use function key;
  */
 final class JsonReporter extends Reporter implements FormatterInterface
 {
-    protected const NAME = 'json';
+    protected const string NAME = 'json';
 
     public function format(mixed $data): void
     {

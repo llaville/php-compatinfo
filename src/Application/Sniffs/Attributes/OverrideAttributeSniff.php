@@ -29,7 +29,7 @@ use Generator;
 final class OverrideAttributeSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA83 = 'CA8302';
+    private const string CA83 = 'CA8302';
 
     public function getRules(): Generator
     {

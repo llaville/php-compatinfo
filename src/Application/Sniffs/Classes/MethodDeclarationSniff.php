@@ -28,7 +28,7 @@ use Generator;
 final class MethodDeclarationSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA40 = 'CA4001';
+    private const string CA40 = 'CA4001';
 
     /**
      * @inheritdoc

@@ -27,7 +27,7 @@ use PhpParser\Node;
 final class StaticVarInitializerSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA83 = 'CA8303';
+    private const string CA83 = 'CA8303';
 
     public function getRules(): Generator
     {

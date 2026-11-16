@@ -28,7 +28,7 @@ use Generator;
 final class CombinedComparisonOperatorSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA70 = 'CA7006';
+    private const string CA70 = 'CA7006';
 
     /**
      * @inheritDoc

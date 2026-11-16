@@ -30,7 +30,7 @@ use Generator;
 final class MatchSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8004';
+    private const string CA80 = 'CA8004';
 
     public function getRules(): Generator
     {

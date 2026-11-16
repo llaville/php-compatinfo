@@ -37,8 +37,8 @@ use function is_string;
 final class ArrayUnpackingSyntaxSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA74 = 'CA7402';
-    private const CA81 = 'CA8110';
+    private const string CA74 = 'CA7402';
+    private const string CA81 = 'CA8110';
 
     public function getRules(): Generator
     {

@@ -36,7 +36,7 @@ use function strtolower;
 final class SameSiteCookieSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA73 = 'CA7301';
+    private const string CA73 = 'CA7301';
 
     public function getRules(): Generator
     {

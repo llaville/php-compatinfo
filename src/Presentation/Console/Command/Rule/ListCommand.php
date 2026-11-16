@@ -37,9 +37,9 @@ use function substr;
  */
 final class ListCommand extends AbstractCommand implements CommandInterface
 {
-    public const NAME = 'rule:list';
+    public const string NAME = 'rule:list';
 
-    private const MAX_LENGTH_DESCRIPTION = 66;
+    private const int MAX_LENGTH_DESCRIPTION = 66;
 
     /** @var array<int, mixed> */
     private array $rules;
