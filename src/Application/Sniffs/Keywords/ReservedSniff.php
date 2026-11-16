@@ -33,41 +33,6 @@ final class ReservedSniff extends SniffAbstract
     // Reserved for future usage in next CompatInfo versions
     private KeywordBag $softReserved;   // @phpstan-ignore-line
 
-    private function initialize(): void
-    {
-        /**
-         * The following words cannot be used to name a class, interface or trait,
-         * and they are also prohibited from being used in namespaces.
-         * @var array<string, string> $forbiddenNames
-         */
-        $forbiddenNames = [
-            'bool' => '7.0',
-            'int' => '7.0',
-            'float' => '7.0',
-            'string' => '7.0',
-            'null' => '7.0',
-            'true' => '7.0',
-            'false' => '7.0',
-            'void', '7.1',
-            'iterable' => '7.1',
-            'object' => '7.2',
-            'mixed' => '8.0',
-            'never' => '8.1',
-        ];
-        $this->forbiddenNames = new KeywordBag($forbiddenNames);
-
-        /**
-         * The following list of words have had soft reservations placed on them.
-         * Whilst they may still be used as class, interface, and trait names
-         * usage of them is highly discouraged since they may be used in future versions of PHP.
-         */
-        $this->softReserved = new KeywordBag([
-            'enum' => '8.1',
-            'resource' => '7.0',
-            'numeric' => '7.0',
-        ]);
-    }
-
     public function enterSniff(): void
     {
         parent::enterSniff();
@@ -119,6 +84,41 @@ final class ReservedSniff extends SniffAbstract
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP53',
             ];
         }
+    }
+
+    private function initialize(): void
+    {
+        /**
+         * The following words cannot be used to name a class, interface or trait,
+         * and they are also prohibited from being used in namespaces.
+         * @var array<string, string> $forbiddenNames
+         */
+        $forbiddenNames = [
+            'bool' => '7.0',
+            'int' => '7.0',
+            'float' => '7.0',
+            'string' => '7.0',
+            'null' => '7.0',
+            'true' => '7.0',
+            'false' => '7.0',
+            'void', '7.1',
+            'iterable' => '7.1',
+            'object' => '7.2',
+            'mixed' => '8.0',
+            'never' => '8.1',
+        ];
+        $this->forbiddenNames = new KeywordBag($forbiddenNames);
+
+        /**
+         * The following list of words have had soft reservations placed on them.
+         * Whilst they may still be used as class, interface, and trait names
+         * usage of them is highly discouraged since they may be used in future versions of PHP.
+         */
+        $this->softReserved = new KeywordBag([
+            'enum' => '8.1',
+            'resource' => '7.0',
+            'numeric' => '7.0',
+        ]);
     }
 
     /**

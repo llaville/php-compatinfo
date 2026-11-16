@@ -39,10 +39,10 @@ final class ListCommand extends AbstractCommand implements CommandInterface
 {
     public const NAME = 'rule:list';
 
+    private const MAX_LENGTH_DESCRIPTION = 66;
+
     /** @var array<int, mixed> */
     private array $rules;
-
-    private const MAX_LENGTH_DESCRIPTION = 66;
 
     /**
      * @param SniffCollectionInterface<SniffInterface> $sniffCollection

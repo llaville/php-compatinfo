@@ -36,18 +36,6 @@ final class CryptStringSniff extends SniffAbstract
     private const CA53 = 'CA5305';
     private KeywordBag $algorithms;
 
-    private function initialize(): void
-    {
-        $this->algorithms = new KeywordBag(
-            [
-                'BLOWFISH' => '5.3.7',
-                'SHA-256' => '5.3.2',
-                'SHA-512' => '5.3.2',
-                'MD5' => '5.3.0',
-            ],
-        );
-    }
-
     public function enterSniff(): void
     {
         parent::enterSniff();
@@ -123,5 +111,17 @@ final class CryptStringSniff extends SniffAbstract
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP53',
             ];
         }
+    }
+
+    private function initialize(): void
+    {
+        $this->algorithms = new KeywordBag(
+            [
+                'BLOWFISH' => '5.3.7',
+                'SHA-256' => '5.3.2',
+                'SHA-512' => '5.3.2',
+                'MD5' => '5.3.0',
+            ],
+        );
     }
 }

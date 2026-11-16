@@ -46,13 +46,6 @@ final class PowOperatorSniff extends SniffAbstract
         return null;
     }
 
-    private function isPowOperator(Node $node): bool
-    {
-        return ($node instanceof Node\Expr\BinaryOp\Pow
-            || $node instanceof Node\Expr\AssignOp\Pow
-        );
-    }
-
     public function getRules(): Generator
     {
         yield self::CA56 => [
@@ -60,5 +53,12 @@ final class PowOperatorSniff extends SniffAbstract
             'fullDescription' => "Exponentiation via ** is available since PHP 5.6.0",
             'helpUri' => '%baseHelpUri%/components/sniffs/PHP56',
         ];
+    }
+
+    private function isPowOperator(Node $node): bool
+    {
+        return ($node instanceof Node\Expr\BinaryOp\Pow
+            || $node instanceof Node\Expr\AssignOp\Pow
+        );
     }
 }

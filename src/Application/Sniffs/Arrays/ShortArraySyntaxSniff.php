@@ -57,15 +57,6 @@ final class ShortArraySyntaxSniff extends SniffAbstract
         return null;
     }
 
-    private function isShortArraySyntax(Node $node): bool
-    {
-        if (!$node instanceof Node\Expr\Array_) {
-            return false;
-        }
-        $i = $node->getAttribute('startTokenPos');
-        return '[' == $this->tokens[$i]->text;
-    }
-
     public function getRules(): Generator
     {
         yield self::CA54 => [
@@ -73,5 +64,14 @@ final class ShortArraySyntaxSniff extends SniffAbstract
             'fullDescription' => "Short array syntax is available since PHP 5.4.0",
             'helpUri' => '%baseHelpUri%/components/sniffs/PHP54',
         ];
+    }
+
+    private function isShortArraySyntax(Node $node): bool
+    {
+        if (!$node instanceof Node\Expr\Array_) {
+            return false;
+        }
+        $i = $node->getAttribute('startTokenPos');
+        return '[' == $this->tokens[$i]->text;
     }
 }

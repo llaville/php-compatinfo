@@ -40,13 +40,6 @@ final class MagicMethodsSniff extends SniffAbstract
     /** @var string[] */
     private array $mm501;
 
-    private function initialize(): void
-    {
-        $this->mm501 = ['__isset', '__unset', '__set_state'];
-        $this->mm503 = ['__callStatic', '__invoke'];
-        $this->mm506 = ['__debugInfo'];
-    }
-
     public function enterSniff(): void
     {
         parent::enterSniff();
@@ -105,5 +98,12 @@ final class MagicMethodsSniff extends SniffAbstract
                 . ' since PHP 5.6: ' . implode(', ', $this->mm506),
             'helpUri' => '%baseHelpUri%/components/sniffs/PHP56',
         ];
+    }
+
+    private function initialize(): void
+    {
+        $this->mm501 = ['__isset', '__unset', '__set_state'];
+        $this->mm503 = ['__callStatic', '__invoke'];
+        $this->mm506 = ['__debugInfo'];
     }
 }

@@ -78,6 +78,12 @@ final class SarifReporter extends Reporter implements
     AfterFileAnalysisInterface
 {
     protected const NAME = 'sarif';
+
+    private const PHP_VERSIONS = [
+        '50', '51', '52', '53', '54', '55', '56',
+        '70', '71', '72', '73', '74',
+        '80', '81', '82', '83', '84',
+    ];
     /** @var Result[] */
     private array $results = [];
     private string $source;
@@ -85,12 +91,6 @@ final class SarifReporter extends Reporter implements
     private SniffCollectionInterface $sniffs;
     private string $applicationVersion;
     private bool $reporterAllowed;
-
-    private const PHP_VERSIONS = [
-        '50', '51', '52', '53', '54', '55', '56',
-        '70', '71', '72', '73', '74',
-        '80', '81', '82', '83', '84',
-    ];
 
     /**
      * @param SniffCollectionInterface<SniffInterface> $sniffs
