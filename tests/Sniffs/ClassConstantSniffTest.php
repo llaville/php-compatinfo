@@ -49,12 +49,12 @@ final class ClassConstantSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '4.0.0',
-            $constants['C\THREE']['php.min']
+            $constants['C\THREE']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $constants['C\THREE']['php.max']
+            $constants['C\THREE']['php.max'],
         );
     }
 
@@ -74,12 +74,12 @@ final class ClassConstantSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.1.0beta1',
-            $constants['Foo\XX']['php.min']
+            $constants['Foo\XX']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $constants['Foo\XX']['php.max']
+            $constants['Foo\XX']['php.max'],
         );
     }
 }

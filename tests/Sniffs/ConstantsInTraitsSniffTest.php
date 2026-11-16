@@ -48,11 +48,11 @@ final class ConstantsInTraitsSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.2.0beta3',
-            $traits['Foo']['php.min']
+            $traits['Foo']['php.min'],
         );
         $this->assertEquals(
             '',
-            $traits['Foo']['php.max']
+            $traits['Foo']['php.max'],
         );
     }
 }

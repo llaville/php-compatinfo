@@ -62,7 +62,7 @@ final class EventDispatcher extends SymfonyEventDispatcher
     public function __construct(
         InputInterface $input,
         EventSubscriberInterface $profileEventSubscriber,
-        ExtensionLoaderInterface $extensionLoader
+        ExtensionLoaderInterface $extensionLoader,
     ) {
         parent::__construct();
 

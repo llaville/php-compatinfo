@@ -43,11 +43,11 @@ final class MethodDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '4.0.0',
-            $methods['Foo\someThing']['php.min']
+            $methods['Foo\someThing']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Foo\someThing']['php.max']
+            $methods['Foo\someThing']['php.max'],
         );
     }
 
@@ -63,11 +63,11 @@ final class MethodDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.0.0',
-            $methods['Foo\someThing']['php.min']
+            $methods['Foo\someThing']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Foo\someThing']['php.max']
+            $methods['Foo\someThing']['php.max'],
         );
     }
 
@@ -87,21 +87,21 @@ final class MethodDeclarationSniffTest extends SniffTestCase
         // implicitly public visibility
         $this->assertEquals(
             '4.0.0',
-            $methods['Foo2\bar']['php.min']
+            $methods['Foo2\bar']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Foo2\bar']['php.max']
+            $methods['Foo2\bar']['php.max'],
         );
 
         // explicitly public visibility
         $this->assertEquals(
             '5.0.0',
-            $methods['Foo2\baz']['php.min']
+            $methods['Foo2\baz']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Foo2\baz']['php.max']
+            $methods['Foo2\baz']['php.max'],
         );
     }
 }

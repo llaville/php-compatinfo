@@ -60,11 +60,11 @@ final class ConditionIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -85,34 +85,34 @@ final class ConditionIssueTest extends TestCase
 
         $this->assertEquals(
             '4.3.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertArrayHasKey('Normalizer', $classes);
 
         $this->assertEquals(
             '5.3.0alpha1',
-            $classes['Normalizer']['php.min']
+            $classes['Normalizer']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['Normalizer']['php.max']
+            $classes['Normalizer']['php.max'],
         );
         $this->assertEquals(
             'intl',
-            $classes['Normalizer']['ext.name']
+            $classes['Normalizer']['ext.name'],
         );
         $this->assertEquals(
             '1.0.0beta',
-            $classes['Normalizer']['ext.min']
+            $classes['Normalizer']['ext.min'],
         );
         $this->assertEquals(
             '',
-            $classes['Normalizer']['ext.max']
+            $classes['Normalizer']['ext.max'],
         );
     }
 
@@ -132,11 +132,11 @@ final class ConditionIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -157,34 +157,34 @@ final class ConditionIssueTest extends TestCase
 
         $this->assertEquals(
             '5.3.0alpha1',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertArrayHasKey('Normalizer\normalize', $methods);
 
         $this->assertEquals(
             '5.3.0alpha1',
-            $methods['Normalizer\normalize']['php.min']
+            $methods['Normalizer\normalize']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Normalizer\normalize']['php.max']
+            $methods['Normalizer\normalize']['php.max'],
         );
         $this->assertEquals(
             'intl',
-            $methods['Normalizer\normalize']['ext.name']
+            $methods['Normalizer\normalize']['ext.name'],
         );
         $this->assertEquals(
             '1.0.0beta',
-            $methods['Normalizer\normalize']['ext.min']
+            $methods['Normalizer\normalize']['ext.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Normalizer\normalize']['ext.max']
+            $methods['Normalizer\normalize']['ext.max'],
         );
     }
 
@@ -215,7 +215,7 @@ final class ConditionIssueTest extends TestCase
                 'str_ends_with',
                 'get_debug_type',
                 'get_resource_id',
-            ]
+            ],
         );
         $this->assertCount(0, $diff, 'Conditional functions analysis does not match');
 
@@ -227,7 +227,7 @@ final class ConditionIssueTest extends TestCase
             array_keys($constants),
             [
                 'FILTER_VALIDATE_BOOL',
-            ]
+            ],
         );
         $this->assertCount(0, $diff, 'Conditional constants analysis does not match');
     }

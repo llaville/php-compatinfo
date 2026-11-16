@@ -44,11 +44,11 @@ final class PropertyHooksSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.4.0',
-            $classes['Person']['php.min']
+            $classes['Person']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['Person']['php.max']
+            $classes['Person']['php.max'],
         );
     }
 
@@ -63,11 +63,11 @@ final class PropertyHooksSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.4.0',
-            $classes['User']['php.min']
+            $classes['User']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['User']['php.max']
+            $classes['User']['php.max'],
         );
     }
 }

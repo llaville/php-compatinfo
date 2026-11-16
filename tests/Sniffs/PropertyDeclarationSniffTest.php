@@ -46,11 +46,11 @@ final class PropertyDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.0.0',
-            $classes['Foo']['php.min']
+            $classes['Foo']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['Foo']['php.max']
+            $classes['Foo']['php.max'],
         );
     }
 }

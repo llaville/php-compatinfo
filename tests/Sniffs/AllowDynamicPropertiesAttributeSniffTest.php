@@ -48,7 +48,7 @@ final class AllowDynamicPropertiesAttributeSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.2.0alpha1',  // due to native AllowDynamicProperties attribute
-            $classes['ClassAllowsDynamicProperties']['php.all']
+            $classes['ClassAllowsDynamicProperties']['php.all'],
         );
     }
 }

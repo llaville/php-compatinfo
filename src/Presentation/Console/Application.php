@@ -64,7 +64,7 @@ class Application extends SymfonyApplication implements ApplicationInterface
     {
         parent::__construct(
             self::NAME,
-            $this->getInstalledVersion(false)
+            $this->getInstalledVersion(false),
         );
         $this->setDispatcher($compatibilityEventDispatcher);
     }
@@ -79,7 +79,7 @@ class Application extends SymfonyApplication implements ApplicationInterface
             static::$logo,
             $this->getName(),
             $this->getVersion(),
-            $this->getInstalledVersion(false, 'bartlett/php-compatinfo-db')
+            $this->getInstalledVersion(false, 'bartlett/php-compatinfo-db'),
         );
     }
 
@@ -102,16 +102,16 @@ class Application extends SymfonyApplication implements ApplicationInterface
                 'profile',
                 null,
                 InputOption::VALUE_NONE,
-                'Display timing and memory usage information'
-            )
+                'Display timing and memory usage information',
+            ),
         );
         $definition->addOption(
             new InputOption(
                 'progress',
                 null,
                 InputOption::VALUE_NONE,
-                'Show progress bar'
-            )
+                'Show progress bar',
+            ),
         );
         $definition->addOption(
             new InputOption(
@@ -119,16 +119,16 @@ class Application extends SymfonyApplication implements ApplicationInterface
                 null,
                 InputOption::VALUE_IS_ARRAY | InputOption::VALUE_REQUIRED,
                 'Format of the output: <comment>' . implode(', ', ReportFormat::values()) . '</comment>',
-                [ReportFormat::console->value]
-            )
+                [ReportFormat::console->value],
+            ),
         );
         $definition->addOption(
             new InputOption(
                 'debug',
                 null,
                 InputOption::VALUE_NONE,
-                'Display debugging information'
-            )
+                'Display debugging information',
+            ),
         );
         if (Phar::running()) {
             $definition->addOption(
@@ -136,8 +136,8 @@ class Application extends SymfonyApplication implements ApplicationInterface
                     'manifest',
                     null,
                     InputOption::VALUE_NONE,
-                    'Show which versions of dependencies are bundled'
-                )
+                    'Show which versions of dependencies are bundled',
+                ),
             );
         } else {
             $definition->addOption(
@@ -145,8 +145,8 @@ class Application extends SymfonyApplication implements ApplicationInterface
                     'config',
                     'c',
                     InputOption::VALUE_REQUIRED,
-                    'Read configuration from PHP file'
-                )
+                    'Read configuration from PHP file',
+                ),
             );
         }
         $definition->addOption(
@@ -154,8 +154,8 @@ class Application extends SymfonyApplication implements ApplicationInterface
                 'php',
                 null,
                 InputOption::VALUE_REQUIRED,
-                'PHP feature version (format Major.Minor)'
-            )
+                'PHP feature version (format Major.Minor)',
+            ),
         );
         return $definition;
     }

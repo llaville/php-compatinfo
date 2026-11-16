@@ -47,7 +47,7 @@ final class ErrorHandlerIssueTest extends TestCase
         $this->assertCount(
             0,
             $metrics['files'],
-            sprintf('Expected to analyse empty directory, but found %d file(s)', $metrics['files'])
+            sprintf('Expected to analyse empty directory, but found %d file(s)', $metrics['files']),
         );
     }
 
@@ -67,13 +67,13 @@ final class ErrorHandlerIssueTest extends TestCase
         $this->assertCount(
             1,
             $metrics['files'],
-            sprintf('Expected to analyse only one empty PHP file, but found %d file(s)', $metrics['files'])
+            sprintf('Expected to analyse only one empty PHP file, but found %d file(s)', $metrics['files']),
         );
 
         $this->assertCount(
             1,
             $metrics['errors'],
-            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors'])
+            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors']),
         );
 
         $this->assertStringStartsWith('File has no contents on line 1', $metrics['errors'][0]);
@@ -95,13 +95,13 @@ final class ErrorHandlerIssueTest extends TestCase
         $this->assertCount(
             1,
             $metrics['files'],
-            sprintf('Expected to analyse only one empty PHP file, but found %d file(s)', $metrics['files'])
+            sprintf('Expected to analyse only one empty PHP file, but found %d file(s)', $metrics['files']),
         );
 
         $this->assertCount(
             1,
             $metrics['errors'],
-            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors'])
+            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors']),
         );
 
         $this->assertStringStartsWith('File has no contents on line 1', $metrics['errors'][0]);
@@ -123,13 +123,13 @@ final class ErrorHandlerIssueTest extends TestCase
         $this->assertCount(
             1,
             $metrics['files'],
-            sprintf('Expected to analyse only one file, but found %d file(s)', $metrics['files'])
+            sprintf('Expected to analyse only one file, but found %d file(s)', $metrics['files']),
         );
 
         $this->assertCount(
             1,
             $metrics['errors'],
-            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors'])
+            sprintf('Expected to found only one error, but found %d error(s)', $metrics['errors']),
         );
 
         $this->assertStringStartsWith('Syntax error, unexpected EOF on line 3', $metrics['errors'][0]);

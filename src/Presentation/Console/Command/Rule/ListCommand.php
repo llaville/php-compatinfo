@@ -77,7 +77,7 @@ final class ListCommand extends AbstractCommand implements CommandInterface
                 'php-runtime',
                 null,
                 InputOption::VALUE_IS_ARRAY | InputOption::VALUE_REQUIRED,
-                'Restrict rule list to one or more PHP version (format: major.minor)'
+                'Restrict rule list to one or more PHP version (format: major.minor)',
             )
         ;
     }

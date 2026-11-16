@@ -47,12 +47,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -71,12 +71,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.3.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -92,12 +92,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $methods['Foo\testSelf']['php.min']
+            $methods['Foo\testSelf']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $methods['Foo\testSelf']['php.max']
+            $methods['Foo\testSelf']['php.max'],
         );
     }
 
@@ -113,12 +113,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $methods['Foo\testStatic']['php.min']
+            $methods['Foo\testStatic']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $methods['Foo\testStatic']['php.max']
+            $methods['Foo\testStatic']['php.max'],
         );
     }
 
@@ -134,12 +134,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $methods['B\fn']['php.min']
+            $methods['B\fn']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $methods['B\fn']['php.max']
+            $methods['B\fn']['php.max'],
         );
     }
 
@@ -155,12 +155,12 @@ final class ClosureSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $methods['Foo\staticAnonymousFunction']['php.min']
+            $methods['Foo\staticAnonymousFunction']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $methods['Foo\staticAnonymousFunction']['php.max']
+            $methods['Foo\staticAnonymousFunction']['php.max'],
         );
     }
 }

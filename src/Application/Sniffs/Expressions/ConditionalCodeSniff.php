@@ -48,7 +48,7 @@ final class ConditionalCodeSniff extends SniffAbstract
      */
     public function __construct(
         EventDispatcherInterface $compatibilityEventDispatcher,
-        ReferenceCollectionInterface $referenceCollection
+        ReferenceCollectionInterface $referenceCollection,
     ) {
         parent::__construct($compatibilityEventDispatcher);
         $this->references = $referenceCollection;
@@ -68,7 +68,7 @@ final class ConditionalCodeSniff extends SniffAbstract
             $this->references->find(
                 'functions',
                 (string) $node->name,
-                (in_array('args', $node->getSubNodeNames()) ? count($node->args) : 0)
+                (in_array('args', $node->getSubNodeNames()) ? count($node->args) : 0),
             )
         ;
 

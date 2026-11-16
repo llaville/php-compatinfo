@@ -55,11 +55,11 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $functions['baz']['php.min']
+            $functions['baz']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['baz']['php.max']
+            $functions['baz']['php.max'],
         );
     }
 
@@ -79,7 +79,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.1.0',
-            $functions['test']['php.min']
+            $functions['test']['php.min'],
         );
     }
 
@@ -97,7 +97,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.1.0',
-            $functions['arrayArg']['php.min']
+            $functions['arrayArg']['php.min'],
         );
     }
 
@@ -115,11 +115,11 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.2.0',
-            $functions['selfArg']['php.min']
+            $functions['selfArg']['php.min'],
         );
         $this->assertEquals(
             '5.2.0',
-            $functions['parentArg']['php.min']
+            $functions['parentArg']['php.min'],
         );
     }
 
@@ -137,7 +137,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $functions['callableArg']['php.min']
+            $functions['callableArg']['php.min'],
         );
     }
 
@@ -155,19 +155,19 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.0.0',
-            $functions['boolArg']['php.min']
+            $functions['boolArg']['php.min'],
         );
         $this->assertEquals(
             '7.0.0',
-            $functions['floatArg']['php.min']
+            $functions['floatArg']['php.min'],
         );
         $this->assertEquals(
             '7.0.0',
-            $functions['intArg']['php.min']
+            $functions['intArg']['php.min'],
         );
         $this->assertEquals(
             '7.0.0',
-            $functions['stringArg']['php.min']
+            $functions['stringArg']['php.min'],
         );
     }
 
@@ -185,7 +185,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.1.0',
-            $functions['iterableArg']['php.min']
+            $functions['iterableArg']['php.min'],
         );
     }
 
@@ -203,7 +203,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.2.0',
-            $functions['objectArg']['php.min']
+            $functions['objectArg']['php.min'],
         );
     }
 
@@ -222,7 +222,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.0.0',
-            $functions['Number\__construct']['php.min']
+            $functions['Number\__construct']['php.min'],
         );
     }
 
@@ -241,7 +241,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.1.0',
-            $functions['count_and_iterate']['php.min']
+            $functions['count_and_iterate']['php.min'],
         );
     }
 
@@ -260,7 +260,7 @@ final class ParamTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.2.0',
-            $functions['Foo\bar']['php.min']
+            $functions['Foo\bar']['php.min'],
         );
     }
 }

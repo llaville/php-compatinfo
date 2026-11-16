@@ -43,12 +43,12 @@ final class GeneratorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.5.0',
-            $functions['fib']['php.min']
+            $functions['fib']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['fib']['php.max']
+            $functions['fib']['php.max'],
         );
     }
 
@@ -64,22 +64,22 @@ final class GeneratorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.5.0',
-            $functions['g1']['php.min']
+            $functions['g1']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['g1']['php.max']
+            $functions['g1']['php.max'],
         );
 
         $this->assertEquals(
             '7.0.0',
-            $functions['g2']['php.min']
+            $functions['g2']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['g2']['php.max']
+            $functions['g2']['php.max'],
         );
     }
 
@@ -96,12 +96,12 @@ final class GeneratorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.0.0',
-            $functions['closure-3-8']['php.min']
+            $functions['closure-3-8']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['closure-3-8']['php.max']
+            $functions['closure-3-8']['php.max'],
         );
     }
 
@@ -120,12 +120,12 @@ final class GeneratorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.5.0',
-            $functions['x']['php.min']
+            $functions['x']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['x']['php.max']
+            $functions['x']['php.max'],
         );
     }
 }

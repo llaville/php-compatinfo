@@ -46,7 +46,7 @@ abstract class AbstractSniffAnalyser implements SniffAnalyserInterface
         EventDispatcherInterface $dispatcher,
         SniffCollectionInterface $sniffs,
         string $attributeParentKey,
-        string $attributeKey
+        string $attributeKey,
     ) {
         $this->profiler = $profiler;
         $this->dispatcher = $dispatcher;

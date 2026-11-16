@@ -113,7 +113,7 @@ final class ParamTypeDeclarationSniff extends SniffAbstract
                     $this->updateNodeElementRule(
                         $node,
                         $this->attributeKeyStore,
-                        sprintf('CA%2d08', str_replace('.', '', $this->paramTypeDeclarations->all()[$key]))
+                        sprintf('CA%2d08', str_replace('.', '', $this->paramTypeDeclarations->all()[$key])),
                     );
                 } else {
                     $this->updateElementVersion($versions, $param->type->getAttribute($this->attributeKeyStore, []));

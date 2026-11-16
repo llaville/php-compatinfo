@@ -50,7 +50,7 @@ final class FiberSniffTest extends SniffTestCase
             ],
             'fiber_example_file_copy.php' => [
                 'php.min' => '8.1.0alpha1',
-            ]
+            ],
         ];
 
         foreach ($provides as $filename => $versions) {

@@ -41,11 +41,11 @@ final class ClassExprSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

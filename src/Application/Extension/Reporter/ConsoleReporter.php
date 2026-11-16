@@ -77,7 +77,7 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
         if (count($files) > 0) {
             $output->columns(
                 count($directories),
-                'Directories                                 %10d'
+                'Directories                                 %10d',
             );
             if ($output->isVerbose()) {
                 $directories = array_map(function ($dir) {
@@ -90,7 +90,7 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
 
             $output->columns(
                 count($files),
-                'Files                                       %10d'
+                'Files                                       %10d',
             );
             if ($output->isVerbose()) {
                 $files = array_map(function ($file) {
@@ -103,7 +103,7 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
 
             $output->columns(
                 count($errors),
-                'Errors                                      %10d'
+                'Errors                                      %10d',
             );
         }
 
@@ -112,14 +112,14 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
                 sprintf(
                     'Found %d error%s, while parsing data source',
                     count($errors),
-                    count($errors) > 1 ? 's' : ''
-                )
+                    count($errors) > 1 ? 's' : '',
+                ),
             );
 
             foreach ($errors as $msg) {
                 $text = sprintf(
                     '<error>!</error> %s',
-                    $msg
+                    $msg,
                 );
                 $output->text($text);
             }
@@ -278,7 +278,7 @@ final class ConsoleReporter extends Reporter implements FormatterInterface
             '',
             '',
             sprintf('<info>%s</info>', $phpRequired),
-            ''
+            '',
         ];
         $rows[] = new TableSeparator();
         $rows[] = $footers;

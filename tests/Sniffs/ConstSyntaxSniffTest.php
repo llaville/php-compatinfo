@@ -44,12 +44,12 @@ final class ConstSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.3.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -68,12 +68,12 @@ final class ConstSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -92,12 +92,12 @@ final class ConstSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '4.3.10',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

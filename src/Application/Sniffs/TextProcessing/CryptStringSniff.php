@@ -42,7 +42,7 @@ final class CryptStringSniff extends SniffAbstract
                 'SHA-256' => '5.3.2',
                 'SHA-512' => '5.3.2',
                 'MD5' => '5.3.0',
-            ]
+            ],
         );
     }
 
@@ -116,7 +116,7 @@ final class CryptStringSniff extends SniffAbstract
                 'fullDescription' => sprintf(
                     "String hashing algorithm '%s' is allowed since PHP %s",
                     $algorithm,
-                    $min
+                    $min,
                 ),
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP53',
             ];

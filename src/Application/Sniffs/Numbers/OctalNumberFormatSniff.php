@@ -60,7 +60,7 @@ final class OctalNumberFormatSniff extends SniffAbstract
         $this->updateNodeElementVersion(
             $node,
             $this->attributeKeyStore,
-            ['ext.name' => 'core', 'ext.min' => '8.1.0', 'php.min' => '8.1.0alpha1']
+            ['ext.name' => 'core', 'ext.min' => '8.1.0', 'php.min' => '8.1.0alpha1'],
         );
         $this->updateNodeElementRule($node, $this->attributeKeyStore, self::CA81);
         return null;

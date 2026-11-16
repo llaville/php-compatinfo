@@ -47,7 +47,7 @@ final class StaticVarInitializerSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.3.0alpha1',
-            $functions['foo']['php.min']
+            $functions['foo']['php.min'],
         );
     }
 }

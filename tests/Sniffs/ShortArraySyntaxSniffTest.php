@@ -47,20 +47,20 @@ final class ShortArraySyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $functions['returnArray']['php.min']
+            $functions['returnArray']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['returnArray']['php.max']
+            $functions['returnArray']['php.max'],
         );
 
         $this->assertEquals(
             '5.3.0', // normal array syntax but inside a function of a namespace
-            $functions['N\returnArray']['php.min']
+            $functions['N\returnArray']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['N\returnArray']['php.max']
+            $functions['N\returnArray']['php.max'],
         );
     }
 }

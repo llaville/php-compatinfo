@@ -147,7 +147,7 @@ abstract class SniffAbstract extends NodeVisitorAbstract implements SniffInterfa
         $this->updateNodeElementRule(
             $node,
             $this->attributeKeyStore,
-            sprintf('CA%2d07', str_replace('.', '', $this->forbiddenNames->all()[$name]))
+            sprintf('CA%2d07', str_replace('.', '', $this->forbiddenNames->all()[$name])),
         );
     }
 }

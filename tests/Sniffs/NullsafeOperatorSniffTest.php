@@ -49,11 +49,11 @@ final class NullsafeOperatorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.0.0beta1',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

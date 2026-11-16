@@ -56,7 +56,7 @@ final class ClassIssueTest extends TestCase
             $this->assertArrayHasKey(
                 $e,
                 $extensions,
-                "Extension $e is not found in analysis results while it should be"
+                "Extension $e is not found in analysis results while it should be",
             );
         }
     }
@@ -76,12 +76,12 @@ final class ClassIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

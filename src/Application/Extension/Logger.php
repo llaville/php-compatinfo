@@ -143,7 +143,7 @@ final class Logger implements
     {
         $this->logger->notice(
             'Parsing the data source "{source}" is over with {successCount} files proceeded !',
-            $event->getArguments()
+            $event->getArguments(),
         );
     }
 
@@ -159,8 +159,8 @@ final class Logger implements
                 'enterNode %s by %s with attributes [%s]',
                 $node->getType(),
                 get_class($event->getSubject()),
-                json_encode($node->getAttributes())
-            )
+                json_encode($node->getAttributes()),
+            ),
         );
     }
 
@@ -176,8 +176,8 @@ final class Logger implements
                 'leaveNode %s by %s with attributes [%s]',
                 $node->getType(),
                 get_class($event->getSubject()),
-                json_encode($node->getAttributes())
-            )
+                json_encode($node->getAttributes()),
+            ),
         );
     }
 
