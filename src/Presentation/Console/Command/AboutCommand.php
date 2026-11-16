@@ -65,7 +65,7 @@ final class AboutCommand extends AbstractCommand implements CommandInterface
 
         $dbVersion = $app->getInstalledVersion(false, 'bartlett/php-compatinfo-db');
 
-        list($majorVersion, $minorVersion, ) = sscanf($dbVersion, '%d.%d.%s');
+        [$majorVersion, $minorVersion, ] = sscanf($dbVersion, '%d.%d.%s');
 
         $dbWebSite = sprintf(
             '%s/%d.%d',
@@ -76,7 +76,7 @@ final class AboutCommand extends AbstractCommand implements CommandInterface
 
         $parameters = $app->getApplicationParameters();
 
-        list($majorVersion, $minorVersion, ) = sscanf($app->getLongVersion(), '%d.%d.%s');
+        [$majorVersion, $minorVersion, ] = sscanf($app->getLongVersion(), '%d.%d.%s');
 
         $webSite = sprintf(
             '%s/%d.%d',

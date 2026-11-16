@@ -43,7 +43,7 @@ final class ConfigResolver
 
         if ($input->hasParameterOption('--php', true)) {
             $phpVersion = $input->getParameterOption('--php', null, true);
-            list($major, $minor) = sscanf($phpVersion, "%d.%d");
+            [$major, $minor] = sscanf($phpVersion, "%d.%d");
         } else {
             $major = PHP_MAJOR_VERSION;
             $minor = PHP_MINOR_VERSION;
