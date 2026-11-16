@@ -23,10 +23,12 @@ use Symfony\Component\Console\Output\ConsoleOutput;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
 use Throwable;
+
 use function array_merge;
 use function array_search;
 use function implode;
 use function str_replace;
+
 use const DIRECTORY_SEPARATOR;
 
 /**

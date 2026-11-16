@@ -25,6 +25,7 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\Finder\SplFileInfo;
 
 use OutOfBoundsException;
+
 use function array_map;
 use function array_pop;
 use function array_slice;

@@ -19,6 +19,7 @@ use Bartlett\CompatInfo\Application\Service\SourceProvider;
 
 use Exception;
 use RuntimeException;
+
 use function realpath;
 
 /**

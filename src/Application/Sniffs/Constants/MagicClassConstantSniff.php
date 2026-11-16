@@ -14,6 +14,7 @@ use Bartlett\CompatInfo\Application\Sniffs\SniffAbstract;
 use PhpParser\Node;
 
 use Generator;
+
 use function strcasecmp;
 
 /**
