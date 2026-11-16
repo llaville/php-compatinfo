@@ -114,7 +114,7 @@ final class RuleReporter extends Reporter implements FormatterInterface
         $codeByPhpVersion = [];
         $ruleIds = array_keys($rules);
         foreach ($ruleIds as $code) {
-            list($phpVersionString, ) = sscanf($code, 'CA%2d%2d');
+            [$phpVersionString, ] = sscanf($code, 'CA%2d%2d');
             if (!isset($codeByPhpVersion[$phpVersionString])) {
                 $codeByPhpVersion[$phpVersionString] = 0;
             }
