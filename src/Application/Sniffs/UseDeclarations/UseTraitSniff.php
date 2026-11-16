@@ -28,7 +28,7 @@ use Generator;
 final class UseTraitSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA54 = 'CA5407';
+    private const string CA54 = 'CA5407';
 
     /**
      * @inheritDoc

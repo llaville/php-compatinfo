@@ -25,8 +25,8 @@ use Generator;
 final class DynamicAccessSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA53M = 'CA5307';
-    private const CA53P = 'CA5308';
+    private const string CA53M = 'CA5307';
+    private const string CA53P = 'CA5308';
 
     public function getRules(): Generator
     {

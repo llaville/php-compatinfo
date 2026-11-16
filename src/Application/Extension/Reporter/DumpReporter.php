@@ -21,7 +21,7 @@ use function var_dump;
  */
 final class DumpReporter extends Reporter implements FormatterInterface
 {
-    protected const NAME = 'dump';
+    protected const string NAME = 'dump';
 
     public function format(mixed $data): void
     {

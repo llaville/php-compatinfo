@@ -30,7 +30,7 @@ use Generator;
 final class PropertyPromotionSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8003';
+    private const string CA80 = 'CA8003';
 
     public function getRules(): Generator
     {

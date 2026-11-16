@@ -77,9 +77,9 @@ final class SarifReporter extends Reporter implements
     FormatterInterface,
     AfterFileAnalysisInterface
 {
-    protected const NAME = 'sarif';
+    protected const string NAME = 'sarif';
 
-    private const PHP_VERSIONS = [
+    private const array PHP_VERSIONS = [
         '50', '51', '52', '53', '54', '55', '56',
         '70', '71', '72', '73', '74',
         '80', '81', '82', '83', '84',

@@ -30,7 +30,7 @@ use Generator;
 final class UseConstFunctionSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA56 = 'CA5603';
+    private const string CA56 = 'CA5603';
 
     public function enterNode(Node $node): int|Node|null
     {

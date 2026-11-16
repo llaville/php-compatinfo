@@ -30,8 +30,8 @@ use Generator;
 final class ConstSyntaxSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA53 = 'CA5306';
-    private const CA56 = 'CA5606';
+    private const string CA53 = 'CA5306';
+    private const string CA56 = 'CA5606';
 
     /**
      * @inheritDoc

@@ -52,10 +52,10 @@ final class CompatibilityAnalyser extends AbstractSniffAnalyser
 {
     use VersionUpdater;
 
-    protected const ANALYSER_NODE_ATTRIBUTE = 'bartlett.data_collector';
-    protected const PARENT_NODE_ATTRIBUTE = 'bartlett.parent';
-    protected const NAMESPACED_NAME_NODE_ATTRIBUTE = 'bartlett.name';
-    protected const COLLECTOR_NAME = self::class;
+    protected const string ANALYSER_NODE_ATTRIBUTE = 'bartlett.data_collector';
+    protected const string PARENT_NODE_ATTRIBUTE = 'bartlett.parent';
+    protected const string NAMESPACED_NAME_NODE_ATTRIBUTE = 'bartlett.name';
+    protected const string COLLECTOR_NAME = self::class;
 
     /** @var array<string, string> */
     private array $aliases;

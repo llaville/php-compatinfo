@@ -29,7 +29,7 @@ use Generator;
 final class DynamicClassConstantFetchSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA83 = 'CA8304';
+    private const string CA83 = 'CA8304';
 
     public function getRules(): Generator
     {

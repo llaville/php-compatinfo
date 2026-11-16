@@ -39,7 +39,7 @@ use function version_compare;
  */
 final class ConsoleReporter extends Reporter implements FormatterInterface
 {
-    protected const NAME = 'console';
+    protected const string NAME = 'console';
 
     /** @var array<string, mixed> */
     private array $metrics;

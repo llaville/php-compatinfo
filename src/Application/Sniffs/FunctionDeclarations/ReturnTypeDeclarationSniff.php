@@ -35,10 +35,10 @@ use function strcasecmp;
 final class ReturnTypeDeclarationSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA70 = 'CA7001';
-    private const CA8105 = 'CA8105';
-    private const CA8106 = 'CA8106';
-    private const CA8202 = 'CA8202';
+    private const string CA70 = 'CA7001';
+    private const string CA8105 = 'CA8105';
+    private const string CA8106 = 'CA8106';
+    private const string CA8202 = 'CA8202';
 
     /**
      * @inheritDoc

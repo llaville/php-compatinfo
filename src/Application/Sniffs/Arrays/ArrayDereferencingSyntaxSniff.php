@@ -28,7 +28,7 @@ use Generator;
 final class ArrayDereferencingSyntaxSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA54 = 'CA5402';
+    private const string CA54 = 'CA5402';
 
     /**
      * @inheritDoc

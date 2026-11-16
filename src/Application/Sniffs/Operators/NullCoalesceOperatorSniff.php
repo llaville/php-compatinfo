@@ -29,7 +29,7 @@ use Generator;
 final class NullCoalesceOperatorSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA70 = 'CA7005';
+    private const string CA70 = 'CA7005';
 
     /**
      * @inheritDoc

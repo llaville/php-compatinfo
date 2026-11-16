@@ -29,7 +29,7 @@ use Generator;
 final class ShortTernaryOperatorSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA53 = 'CA5304';
+    private const string CA53 = 'CA5304';
 
     /**
      * @inheritDoc

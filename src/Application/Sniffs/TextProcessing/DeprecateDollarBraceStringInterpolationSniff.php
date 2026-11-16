@@ -26,7 +26,7 @@ use PhpParser\Node;
 final class DeprecateDollarBraceStringInterpolationSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA82 = 'CA8206';
+    private const string CA82 = 'CA8206';
     /** @var array<int, mixed> */
     private array $tokens;
 

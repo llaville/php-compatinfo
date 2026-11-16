@@ -31,7 +31,7 @@ use Generator;
 final class NamedArgumentDeclarationSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA80 = 'CA8001';
+    private const string CA80 = 'CA8001';
 
     public function getRules(): Generator
     {

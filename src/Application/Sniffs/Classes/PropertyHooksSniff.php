@@ -31,7 +31,7 @@ use Generator;
  */
 final class PropertyHooksSniff extends SniffAbstract
 {
-    private const CA84 = 'CA8401';
+    private const string CA84 = 'CA8401';
 
     public function getRules(): Generator
     {

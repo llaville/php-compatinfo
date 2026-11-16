@@ -31,7 +31,7 @@ use function str_replace;
  */
 final class RuleReporter extends Reporter implements FormatterInterface
 {
-    protected const NAME = 'rule';
+    protected const string NAME = 'rule';
 
     public function format(mixed $data): void
     {

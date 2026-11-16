@@ -36,7 +36,7 @@ use Generator;
 final class ClosureSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA54 = 'CA5401';
+    private const string CA54 = 'CA5401';
 
     /**
      * @inheritDoc

@@ -25,7 +25,7 @@ use function in_array;
  */
 abstract class Reporter implements ExtensionInterface, AfterAnalysisInterface
 {
-    protected const NAME = 'custom';
+    protected const string NAME = 'custom';
     protected InputInterface $input;
     protected OutputInterface $output;
 

@@ -26,7 +26,7 @@ use PhpParser\Node;
  */
 final class ReadonlyClassSniff extends SniffAbstract
 {
-    private const CA82 = 'CA8201';
+    private const string CA82 = 'CA8201';
 
     public function getRules(): Generator
     {

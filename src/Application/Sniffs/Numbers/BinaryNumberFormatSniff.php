@@ -30,7 +30,7 @@ use function substr_compare;
 final class BinaryNumberFormatSniff extends SniffAbstract
 {
     // Rules identifiers for SARIF report
-    private const CA54 = 'CA5406';
+    private const string CA54 = 'CA5406';
     /** @var array<int, mixed> */
     private array $tokens;
 
