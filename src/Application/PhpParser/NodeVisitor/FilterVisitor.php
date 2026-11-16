@@ -60,8 +60,8 @@ class FilterVisitor extends FindingVisitor implements NodeVisitor
     {
         $collection = new ArrayCollection($this->getFoundNodes());
 
-        $mappedCollection =
-            $collection->map(function ($node) {
+        $mappedCollection
+            = $collection->map(function ($node) {
                 return $this->normalizer->normalize($node, '', $this->context);
             })
         ;
