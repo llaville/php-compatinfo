@@ -7,6 +7,7 @@ declare(strict_types=1);
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
  */
+
 namespace Bartlett\CompatInfo\Presentation\Console\Command\Rule;
 
 use Bartlett\CompatInfo\Application\Collection\SniffCollectionInterface;
