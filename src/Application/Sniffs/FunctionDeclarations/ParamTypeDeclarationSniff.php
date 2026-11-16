@@ -43,23 +43,6 @@ final class ParamTypeDeclarationSniff extends SniffAbstract
 {
     private KeywordBag $paramTypeDeclarations;
 
-    private function initialize(): void
-    {
-        // Type declarations were not present in PHP 4.4 or earlier.
-        $this->paramTypeDeclarations = new KeywordBag([
-            'array' => '5.1',
-            'self' => '5.2',
-            'parent' => '5.2',
-            'callable' => '5.4',
-            'bool' => '7.0',
-            'float' => '7.0',
-            'int' => '7.0',
-            'string' => '7.0',
-            'iterable' => '7.1',
-            'object' => '7.2',
-        ]);
-    }
-
     public function enterSniff(): void
     {
         parent::enterSniff();
@@ -140,5 +123,22 @@ final class ParamTypeDeclarationSniff extends SniffAbstract
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP' . $since,
             ];
         }
+    }
+
+    private function initialize(): void
+    {
+        // Type declarations were not present in PHP 4.4 or earlier.
+        $this->paramTypeDeclarations = new KeywordBag([
+            'array' => '5.1',
+            'self' => '5.2',
+            'parent' => '5.2',
+            'callable' => '5.4',
+            'bool' => '7.0',
+            'float' => '7.0',
+            'int' => '7.0',
+            'string' => '7.0',
+            'iterable' => '7.1',
+            'object' => '7.2',
+        ]);
     }
 }

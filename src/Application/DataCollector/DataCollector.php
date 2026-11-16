@@ -27,6 +27,8 @@ use Symfony\Component\Finder\SplFileInfo;
  */
 abstract class DataCollector implements DataCollectorInterface
 {
+    use VersionUpdater;
+
     /** @var array<string, mixed> */
     protected array $data = [];
     protected string $name;
@@ -35,8 +37,6 @@ abstract class DataCollector implements DataCollectorInterface
     /** @var string[] */
     protected array $errors = [];
     protected NodeVisitor $nodeVisitor;
-
-    use VersionUpdater;
 
     public function __construct(NodeVisitor $visitor)
     {

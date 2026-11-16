@@ -16,11 +16,11 @@ namespace Bartlett\CompatInfo\Application\Profiler;
  */
 final class Profile implements CollectorInterface
 {
+    use CollectorTrait;
+
     private string $token;
     /** @var array<string, mixed> */
     private array $data;
-
-    use CollectorTrait;
 
     /**
      * Profile constructor.

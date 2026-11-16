@@ -50,6 +50,8 @@ use function trim;
  */
 final class CompatibilityAnalyser extends AbstractSniffAnalyser
 {
+    use VersionUpdater;
+
     protected const ANALYSER_NODE_ATTRIBUTE = 'bartlett.data_collector';
     protected const PARENT_NODE_ATTRIBUTE = 'bartlett.parent';
     protected const NAMESPACED_NAME_NODE_ATTRIBUTE = 'bartlett.name';
@@ -66,8 +68,6 @@ final class CompatibilityAnalyser extends AbstractSniffAnalyser
     private array $tokens;
     /** @var callable */
     private $contextCallback;
-
-    use VersionUpdater;
 
     /**
      * Initializes the compatibility analyser

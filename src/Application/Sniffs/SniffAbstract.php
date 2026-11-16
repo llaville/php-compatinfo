@@ -35,6 +35,10 @@ use Generator;
  */
 abstract class SniffAbstract extends NodeVisitorAbstract implements SniffInterface
 {
+    use VersionUpdater;
+
+    use RuleUpdater;
+
     /** @var null|callable */
     protected $contextCallback;
     protected string $contextIdentifier;
@@ -43,10 +47,6 @@ abstract class SniffAbstract extends NodeVisitorAbstract implements SniffInterfa
     protected string $attributeParentKeyStore;
     protected string $attributeKeyStore;
     protected EventDispatcherInterface $dispatcher;
-
-    use VersionUpdater;
-
-    use RuleUpdater;
 
     public function __construct(EventDispatcherInterface $compatibilityEventDispatcher)
     {

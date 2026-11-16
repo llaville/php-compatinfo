@@ -24,12 +24,12 @@ use PhpParser\NodeVisitorAbstract;
  */
 final class VersionResolverVisitor extends NodeVisitorAbstract
 {
+    use VersionUpdater;
+
     private string $attributeKey;
     private string $attributeNamespacedName;
     /** @var ReferenceCollectionInterface<string, array> */
     private ReferenceCollectionInterface $references;
-
-    use VersionUpdater;
 
     /**
      * Constructs a version resolution visitor.

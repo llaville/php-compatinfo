@@ -31,13 +31,13 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
  */
 abstract class AbstractSniffAnalyser implements SniffAnalyserInterface
 {
+    protected ProfilerInterface $profiler;
+
     private EventDispatcherInterface $dispatcher;
     /** @var SniffCollectionInterface<SniffInterface>  */
     private SniffCollectionInterface $sniffs;
     private string $attributeParentKey;
     private string $attributeKey;
-
-    protected ProfilerInterface $profiler;
 
     /**
      * @param SniffCollectionInterface<SniffInterface> $sniffs

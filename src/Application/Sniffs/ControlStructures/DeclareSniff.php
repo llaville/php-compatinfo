@@ -34,17 +34,6 @@ final class DeclareSniff extends SniffAbstract
 {
     private KeywordBag $directives;
 
-    private function initialize(): void
-    {
-        $this->directives = new KeywordBag(
-            [
-                'ticks' => '4.0',
-                'encoding' => '5.3',
-                'strict_types' => '7.0',
-            ],
-        );
-    }
-
     public function enterSniff(): void
     {
         parent::enterSniff();
@@ -85,5 +74,16 @@ final class DeclareSniff extends SniffAbstract
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP53',
             ];
         }
+    }
+
+    private function initialize(): void
+    {
+        $this->directives = new KeywordBag(
+            [
+                'ticks' => '4.0',
+                'encoding' => '5.3',
+                'strict_types' => '7.0',
+            ],
+        );
     }
 }

@@ -40,11 +40,6 @@ class Application extends SymfonyApplication implements ApplicationInterface
 {
     protected ?ContainerInterface $container;
 
-    public function setContainer(?ContainerInterface $container = null): void
-    {
-        $this->container = $container;
-    }
-
     /**
      * @link http://patorjk.com/software/taag/#p=display&f=Standard&t=phpCompatInfo
      * editorconfig-checker-disable
@@ -71,6 +66,11 @@ class Application extends SymfonyApplication implements ApplicationInterface
         $this->setDispatcher($compatibilityEventDispatcher);
     }
 
+    public function setContainer(?ContainerInterface $container = null): void
+    {
+        $this->container = $container;
+    }
+
     /**
      * @inheritDoc
      */
@@ -91,6 +91,50 @@ class Application extends SymfonyApplication implements ApplicationInterface
     public function getLongVersion(): string
     {
         return $this->getInstalledVersion();
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function run(?InputInterface $input = null, ?OutputInterface $output = null): int
+    {
+        if (null === $input) {
+            if ($this->container->has(InputInterface::class)) {
+                $input = $this->container->get(InputInterface::class);
+            } else {
+                $input = new ArgvInput();
+            }
+        }
+
+        if (null === $output) {
+            if ($this->container->has(OutputInterface::class)) {
+                $output = $this->container->get(OutputInterface::class);
+            } else {
+                $output = new ConsoleOutput();
+            }
+        }
+
+        return parent::run($input, $output);
+    }
+
+    public function getInstalledVersion(bool $withRef = true, string $packageName = 'bartlett/php-compatinfo'): ?string
+    {
+        return InstalledVersions::getPrettyVersion($packageName, $withRef);
+    }
+
+    public function getApplicationParameters(): array
+    {
+        /** @var Container $container */
+        $container = $this->container;
+        return $container->getParameterBag()->all();
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function getKernel(): object
+    {
+        return $this->container->get('kernel');
     }
 
     /**
@@ -160,49 +204,5 @@ class Application extends SymfonyApplication implements ApplicationInterface
             ),
         );
         return $definition;
-    }
-
-    /**
-     * @inheritDoc
-     */
-    public function run(?InputInterface $input = null, ?OutputInterface $output = null): int
-    {
-        if (null === $input) {
-            if ($this->container->has(InputInterface::class)) {
-                $input = $this->container->get(InputInterface::class);
-            } else {
-                $input = new ArgvInput();
-            }
-        }
-
-        if (null === $output) {
-            if ($this->container->has(OutputInterface::class)) {
-                $output = $this->container->get(OutputInterface::class);
-            } else {
-                $output = new ConsoleOutput();
-            }
-        }
-
-        return parent::run($input, $output);
-    }
-
-    public function getInstalledVersion(bool $withRef = true, string $packageName = 'bartlett/php-compatinfo'): ?string
-    {
-        return InstalledVersions::getPrettyVersion($packageName, $withRef);
-    }
-
-    public function getApplicationParameters(): array
-    {
-        /** @var Container $container */
-        $container = $this->container;
-        return $container->getParameterBag()->all();
-    }
-
-    /**
-     * @inheritDoc
-     */
-    public function getKernel(): object
-    {
-        return $this->container->get('kernel');
     }
 }
