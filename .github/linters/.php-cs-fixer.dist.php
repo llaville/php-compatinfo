@@ -11,7 +11,7 @@ return (new PhpCsFixer\Config())
     // use default @link https://www.php-fig.org/per/coding-style/
     ->setRules([
         '@PER-CS' => true,
-        'blank_line_after_opening_tag' => false,
+        'blank_line_after_opening_tag' => true,
         'trailing_comma_in_multiline' => false,
         'no_extra_blank_lines' => false,
         'blank_lines_before_namespace' => false,

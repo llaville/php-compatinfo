@@ -1,4 +1,7 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
+
 /**
  * This file is part of the PHP_CompatInfo package.
  *
@@ -23,7 +26,6 @@ use Bartlett\CompatInfo\Application\Query\QueryBusInterface;
 
 use Symfony\Component\Console\Input\ArgvInput;
 use Symfony\Component\Messenger\Exception\HandlerFailedException;
-
 
 $kernel = new ConsoleKernel('prod', false);
 $container = $kernel->createFromInput(new ArgvInput());
