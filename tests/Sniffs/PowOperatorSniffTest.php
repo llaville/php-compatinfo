@@ -48,20 +48,20 @@ final class PowOperatorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $functions['Name\Space\foo']['php.min']
+            $functions['Name\Space\foo']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['Name\Space\foo']['php.max']
+            $functions['Name\Space\foo']['php.max'],
         );
 
         $this->assertEquals(
             '5.6.0',
-            $functions['bar']['php.min']
+            $functions['bar']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['bar']['php.max']
+            $functions['bar']['php.max'],
         );
     }
 
@@ -81,11 +81,11 @@ final class PowOperatorSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

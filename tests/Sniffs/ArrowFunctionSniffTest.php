@@ -50,12 +50,12 @@ final class ArrowFunctionSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.4.0',
-            $methods['Test\method']['php.min']
+            $methods['Test\method']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $methods['Test\method']['php.max']
+            $methods['Test\method']['php.max'],
         );
     }
 }

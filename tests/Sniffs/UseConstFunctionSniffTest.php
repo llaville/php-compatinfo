@@ -43,20 +43,20 @@ final class UseConstFunctionSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.3.0',
-            $namespaces['Name\Space']['php.min']
+            $namespaces['Name\Space']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['Name\Space']['php.max']
+            $namespaces['Name\Space']['php.max'],
         );
 
         $this->assertEquals(
             '5.6.0',
-            $namespaces['Other\Name\Space']['php.min']
+            $namespaces['Other\Name\Space']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['Other\Name\Space']['php.max']
+            $namespaces['Other\Name\Space']['php.max'],
         );
     }
 
@@ -72,20 +72,20 @@ final class UseConstFunctionSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.3.0',
-            $namespaces['Name\Space']['php.min']
+            $namespaces['Name\Space']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['Name\Space']['php.max']
+            $namespaces['Name\Space']['php.max'],
         );
 
         $this->assertEquals(
             '5.6.0',
-            $namespaces['Other\Name\Space']['php.min']
+            $namespaces['Other\Name\Space']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['Other\Name\Space']['php.max']
+            $namespaces['Other\Name\Space']['php.max'],
         );
     }
 }

@@ -234,7 +234,7 @@ final class SarifReporter extends Reporter implements
                 'helpUri' => '%baseHelpUri%/components/sniffs/PHP' . $phpVer,
                 'messages' => [
                     'default' => "File '{0}' requires at least PHP "
-                        . sprintf('%1s.%1s', $phpVer[0], $phpVer[1])
+                        . sprintf('%1s.%1s', $phpVer[0], $phpVer[1]),
                 ],
             ];
         }
@@ -254,7 +254,7 @@ final class SarifReporter extends Reporter implements
             $rule->setFullDescription($text);
         }
         $rule->setHelpUri(
-            str_replace('%baseHelpUri%', SniffCollectionInterface::BASE_HELP_URI, $definition['helpUri'])
+            str_replace('%baseHelpUri%', SniffCollectionInterface::BASE_HELP_URI, $definition['helpUri']),
         );
         $messages = $definition['messages'] ?? [];
         foreach ($messages as $key => $text) {

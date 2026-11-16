@@ -78,7 +78,7 @@ final class ParameterTest extends SniffTestCase
     {
         $this->assertFileExists(
             self::$fixtures . $fctname . '.18881d.php',
-            "$extname::$fctname function does not have test file for default arguments"
+            "$extname::$fctname function does not have test file for default arguments",
         );
 
         $dataSource = $fctname . '.18881d.php';
@@ -100,7 +100,7 @@ final class ParameterTest extends SniffTestCase
         $this->assertEquals(
             $parameters[$argc],
             $functions[$fctname]['php.min'],
-            'Wrong version with default arguments on ' . $fctname . ' function'
+            'Wrong version with default arguments on ' . $fctname . ' function',
         );
     }
 
@@ -118,7 +118,7 @@ final class ParameterTest extends SniffTestCase
     {
         $this->assertFileExists(
             self::$fixtures . $fctname . '.18881o.php',
-            "$extname::$fctname function does not have test file for optional arguments"
+            "$extname::$fctname function does not have test file for optional arguments",
         );
 
         $dataSource = $fctname . '.18881o.php';
@@ -139,7 +139,7 @@ final class ParameterTest extends SniffTestCase
         $this->assertEquals(
             $parameters[$argc],
             $functions[$fctname]['php.min'],
-            'Wrong version with optional arguments on ' . $fctname . ' function'
+            'Wrong version with optional arguments on ' . $fctname . ' function',
         );
     }
 }

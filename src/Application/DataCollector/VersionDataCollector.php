@@ -38,7 +38,7 @@ final class VersionDataCollector extends DataCollector
     public function __construct(array $keysAllowed)
     {
         $visitor = new FilterVisitor(
-            new NodeNormalizer()
+            new NodeNormalizer(),
         );
 
         parent::__construct($visitor);
@@ -63,7 +63,7 @@ final class VersionDataCollector extends DataCollector
                 unset(
                     $versions['opt.name'],
                     $versions['opt.group'],
-                    $versions['opt.versions']
+                    $versions['opt.versions'],
                 );
             } else {
                 $versions['parents'] = $element['parents'];
@@ -72,7 +72,7 @@ final class VersionDataCollector extends DataCollector
                 $this->updateElementVersion($this->data[$group][$name], $versions);
                 $this->data[$group][$name]['rules'] = array_merge(
                     $this->data[$group][$name]['rules'] ?? [],
-                    $versions['rules']
+                    $versions['rules'],
                 );
             } else {
                 $this->data[$group][$name] = $versions;
@@ -98,7 +98,7 @@ final class VersionDataCollector extends DataCollector
     {
         $data = array_merge(
             ['versions' => ['php.min' => '4.0.0', 'php.max' => '', 'php.all' => '']],
-            $this->data
+            $this->data,
         );
 
         foreach ($data as $group => $elements) {

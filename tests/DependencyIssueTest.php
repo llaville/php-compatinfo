@@ -50,16 +50,16 @@ final class DependencyIssueTest extends TestCase
 
         $this->assertEquals(
             '5.3.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertEquals(
             '5.3.0',
-            $methods['DateTime\diff']['php.min']
+            $methods['DateTime\diff']['php.min'],
         );
     }
 
@@ -86,7 +86,7 @@ final class DependencyIssueTest extends TestCase
         foreach ($undeclaredClasses as $c) {
             $this->assertFalse(
                 $classes[$c]['declared'],
-                "$c is marked as declared while declaration is not expected"
+                "$c is marked as declared while declaration is not expected",
             );
         }
     }
@@ -107,32 +107,32 @@ final class DependencyIssueTest extends TestCase
 
         $this->assertEquals(
             '5.3.0alpha1',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertEquals(
             'intl',
-            $methods['Normalizer\normalize']['ext.name']
+            $methods['Normalizer\normalize']['ext.name'],
         );
         $this->assertEquals(
             '1.0.0beta',
-            $methods['Normalizer\normalize']['ext.min']
+            $methods['Normalizer\normalize']['ext.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Normalizer\normalize']['ext.max']
+            $methods['Normalizer\normalize']['ext.max'],
         );
         $this->assertEquals(
             '5.3.0alpha1',
-            $methods['Normalizer\normalize']['php.min']
+            $methods['Normalizer\normalize']['php.min'],
         );
         $this->assertEquals(
             '',
-            $methods['Normalizer\normalize']['php.max']
+            $methods['Normalizer\normalize']['php.max'],
         );
     }
 }

@@ -38,8 +38,8 @@ final class FactoryExtensionLoader implements ExtensionLoaderInterface
                 throw new RuntimeException(
                     sprintf(
                         'Class "%s" does not implement a Bartlett\CompatInfo\Application\Extension\ExtensionInterface interface',
-                        get_class($extension)
-                    )
+                        get_class($extension),
+                    ),
                 );
             }
             $this->factories[$extension->getName()] = static fn(): ExtensionInterface => $extension;

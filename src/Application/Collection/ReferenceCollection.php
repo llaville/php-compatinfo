@@ -40,7 +40,7 @@ final class ReferenceCollection extends AbstractLazyCollection implements Refere
     public function __construct(
         ClassRepository $classRepository,
         ConstantRepository $constantRepository,
-        FunctionRepository $functionRepository
+        FunctionRepository $functionRepository,
     ) {
         $this->classRepository = $classRepository;
         $this->constantRepository = $constantRepository;

@@ -52,20 +52,20 @@ final class PhpFeaturesIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $constants['BAR']['php.min']
+            $constants['BAR']['php.min'],
         );
         $this->assertEquals(
             '',
-            $constants['BAR']['php.max']
+            $constants['BAR']['php.max'],
         );
 
         $this->assertEquals(
             '5.3.0',
-            $constants['FOO']['php.min']
+            $constants['FOO']['php.min'],
         );
         $this->assertEquals(
             '',
-            $constants['FOO']['php.max']
+            $constants['FOO']['php.max'],
         );
     }
 
@@ -84,11 +84,11 @@ final class PhpFeaturesIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -107,11 +107,11 @@ final class PhpFeaturesIssueTest extends TestCase
 
         $this->assertEquals(
             '5.3.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -149,11 +149,11 @@ final class PhpFeaturesIssueTest extends TestCase
 
         $this->assertEquals(
             '8.0.0',
-            $classes['ProxyManagerTestAsset\ClassWithPhp80TypedMethods']['php.min']
+            $classes['ProxyManagerTestAsset\ClassWithPhp80TypedMethods']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['ProxyManagerTestAsset\ClassWithPhp80TypedMethods']['php.max']
+            $classes['ProxyManagerTestAsset\ClassWithPhp80TypedMethods']['php.max'],
         );
     }
 }

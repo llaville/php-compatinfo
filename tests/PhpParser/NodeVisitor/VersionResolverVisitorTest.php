@@ -38,12 +38,12 @@ final class VersionResolverVisitorTest extends NodeVisitorTestCase
 
         $this->assertEquals(
             '5.1.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -63,28 +63,28 @@ final class VersionResolverVisitorTest extends NodeVisitorTestCase
 
         $this->assertEquals(
             'spl',
-            $interfaces['RecursiveIterator']['ext.name']
+            $interfaces['RecursiveIterator']['ext.name'],
         );
         $this->assertEquals(
             '5.1.0',
-            $interfaces['RecursiveIterator']['php.min']
+            $interfaces['RecursiveIterator']['php.min'],
         );
         $this->assertEquals(
             '',
-            $interfaces['RecursiveIterator']['php.max']
+            $interfaces['RecursiveIterator']['php.max'],
         );
 
         $this->assertEquals(
             'spl',
-            $classes['Foo']['ext.name']
+            $classes['Foo']['ext.name'],
         );
         $this->assertEquals(
             '5.1.0',
-            $classes['Foo']['php.min']
+            $classes['Foo']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['Foo']['php.max']
+            $classes['Foo']['php.max'],
         );
     }
 }

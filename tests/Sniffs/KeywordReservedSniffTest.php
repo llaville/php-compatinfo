@@ -70,7 +70,7 @@ final class KeywordReservedSniffTest extends SniffTestCase
             'reserved_names_in_namespaces.php' => [
                 'php.min'      => '5.3.0',
                 'php.max'      => '8.1.0',
-            ]
+            ],
         ];
 
         foreach ($provides as $filename => $versions) {

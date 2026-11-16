@@ -43,11 +43,11 @@ final class MagicClassConstantSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.5.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -67,11 +67,11 @@ final class MagicClassConstantSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.5.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

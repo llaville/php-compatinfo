@@ -38,25 +38,25 @@ final class AnalyserCommand extends AbstractCommand implements CommandInterface
             ->addArgument(
                 'source',
                 InputArgument::REQUIRED,
-                'Path to the data source'
+                'Path to the data source',
             )
             ->addOption(
                 'exclude',
                 'e',
                 InputOption::VALUE_IS_ARRAY | InputOption::VALUE_REQUIRED,
-                'Provide one or more folders to exclude from data source scan'
+                'Provide one or more folders to exclude from data source scan',
             )
             ->addOption(
                 'stop-on-failure',
                 null,
                 null,
-                'Stop execution upon first error generated during lexing, parsing or some other operation'
+                'Stop execution upon first error generated during lexing, parsing or some other operation',
             )
             ->addOption(
                 'no-polyfills',
                 null,
                 null,
-                'Whether to disable polyfills'
+                'Whether to disable polyfills',
             )
         ;
     }
@@ -69,7 +69,7 @@ final class AnalyserCommand extends AbstractCommand implements CommandInterface
             $input->getArgument('source'),
             $input->getOption('exclude'),
             $input->getOption('stop-on-failure'),
-            $app->getInstalledVersion()
+            $app->getInstalledVersion(),
         );
 
         try {
@@ -85,8 +85,8 @@ final class AnalyserCommand extends AbstractCommand implements CommandInterface
             $io->error(
                 sprintf(
                     'Cannot analyse data source "%s" for following reason(s)',
-                    $compatibilityQuery->getSource()
-                )
+                    $compatibilityQuery->getSource(),
+                ),
             );
             $io->listing($exceptions);
             $io->note(
@@ -94,8 +94,8 @@ final class AnalyserCommand extends AbstractCommand implements CommandInterface
                     'Issue found by %s version %s with DB version %s',
                     $app->getName(),
                     $app->getInstalledVersion(),
-                    $app->getInstalledVersion(true, 'bartlett/php-compatinfo-db')
-                )
+                    $app->getInstalledVersion(true, 'bartlett/php-compatinfo-db'),
+                ),
             );
             return self::FAILURE;
         }

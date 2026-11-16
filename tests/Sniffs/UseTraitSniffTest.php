@@ -46,11 +46,11 @@ final class UseTraitSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $classes['A']['php.min']
+            $classes['A']['php.min'],
         );
         $this->assertEquals(
             '',
-            $classes['A']['php.max']
+            $classes['A']['php.max'],
         );
     }
 }

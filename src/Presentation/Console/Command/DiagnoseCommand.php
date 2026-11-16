@@ -64,8 +64,8 @@ final class DiagnoseCommand extends AbstractCommand implements CommandInterface
                 '%s version %s DB version %s',
                 $app->getName(),
                 $app->getInstalledVersion(),
-                $app->getInstalledVersion(true, 'bartlett/php-compatinfo-db')
-            )
+                $app->getInstalledVersion(true, 'bartlett/php-compatinfo-db'),
+            ),
         );
 
         if (count($projectRequirements->getFailedRequirements()) === 0) {

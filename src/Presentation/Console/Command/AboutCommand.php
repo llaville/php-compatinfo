@@ -68,7 +68,7 @@ final class AboutCommand extends AbstractCommand implements CommandInterface
             '%s/%d.%d',
             'https://llaville.github.io/php-compatinfo-db',
             $majorVersion,
-            $minorVersion
+            $minorVersion,
         );
 
         $parameters = $app->getApplicationParameters();
@@ -79,7 +79,7 @@ final class AboutCommand extends AbstractCommand implements CommandInterface
             '%s/%d.%d',
             'https://llaville.github.io/php-compatinfo',
             $majorVersion,
-            $minorVersion
+            $minorVersion,
         );
 
         $kernel = $app->getKernel();
@@ -117,28 +117,28 @@ final class AboutCommand extends AbstractCommand implements CommandInterface
             ['Architecture', (\PHP_INT_SIZE * 8) . ' bits'],
             [
                 'Intl locale',
-                class_exists(Locale::class, false) && Locale::getDefault() ? Locale::getDefault() : 'n/a'
+                class_exists(Locale::class, false) && Locale::getDefault() ? Locale::getDefault() : 'n/a',
             ],
             [
                 'Timezone',
-                date_default_timezone_get() . ' (<comment>' . (new DateTimeImmutable())->format(\DateTimeInterface::W3C) . '</>)'
+                date_default_timezone_get() . ' (<comment>' . (new DateTimeImmutable())->format(\DateTimeInterface::W3C) . '</>)',
             ],
             [
                 'OPcache',
                 extension_loaded('Zend OPcache')
                     ? (filter_var(ini_get('opcache.enable'), FILTER_VALIDATE_BOOLEAN) ? 'Enabled' : 'Not enabled')
-                    : 'Not installed'
+                    : 'Not installed',
             ],
             [
                 'APCu',
                 extension_loaded('apcu')
                     ? (filter_var(ini_get('apc.enabled'), FILTER_VALIDATE_BOOLEAN) ? 'Enabled' : 'Not enabled')
-                    : 'Not installed'
+                    : 'Not installed',
             ],
             ['Xdebug',
                 extension_loaded('xdebug')
                     ? ($xdebugMode && 'off' !== $xdebugMode ? 'Enabled (' . $xdebugMode . ')' : 'Not enabled')
-                    : 'Not installed'
+                    : 'Not installed',
             ],
         ];
 

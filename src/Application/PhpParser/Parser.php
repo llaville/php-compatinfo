@@ -57,7 +57,7 @@ final class Parser
     public function __construct(
         EventDispatcherInterface $compatibilityEventDispatcher,
         SniffAnalyserInterface $compatibilityAnalyser,
-        ReferenceCollectionInterface $referenceCollection
+        ReferenceCollectionInterface $referenceCollection,
     ) {
         $this->dispatcher = $compatibilityEventDispatcher;
         $this->analyser = $compatibilityAnalyser;
@@ -104,8 +104,8 @@ final class Parser
                     'successCount' => $this->filesProceeded,
                     'profile' => $profile,
                     'applicationVersion' => $version,
-                ]
-            )
+                ],
+            ),
         );
 
         return $profile;
@@ -120,12 +120,12 @@ final class Parser
 
         $stmts = $this->parser->parse(
             file_get_contents($fileInfo->getPathname()),
-            $this->errorHandler
+            $this->errorHandler,
         );
         if (empty($stmts)) {
             if (!$this->errorHandler->hasErrors()) {
                 $this->errorHandler->handleError(
-                    new Error('File has no contents', ['startLine' => 1])
+                    new Error('File has no contents', ['startLine' => 1]),
                 );
             }
             $stmts = []; // in case PHP-Parser returns NULL

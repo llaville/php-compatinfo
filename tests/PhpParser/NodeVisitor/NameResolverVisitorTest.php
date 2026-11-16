@@ -125,7 +125,7 @@ final class NameResolverVisitorTest extends TestCase
     private function parseAndResolve(string $fixture): array
     {
         $stmts = self::$parser->parse(
-            file_get_contents(self::$fixtures . $fixture)
+            file_get_contents(self::$fixtures . $fixture),
         );
         return self::$traverser->traverse($stmts);
     }

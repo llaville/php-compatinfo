@@ -57,12 +57,12 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -83,22 +83,22 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.1.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertEquals(
             '7.1.0',
-            $functions['testReturn1']['php.min']
+            $functions['testReturn1']['php.min'],
         );
 
         $this->assertEquals(
             '7.1.0',
-            $functions['testReturn2']['php.min']
+            $functions['testReturn2']['php.min'],
         );
     }
 
@@ -117,22 +117,22 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '4.0.0',
-            $functions['noReturnType']['php.min']
+            $functions['noReturnType']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['noReturnType']['php.max']
+            $functions['noReturnType']['php.max'],
         );
 
         $this->assertEquals(
             '7.1.0',
-            $functions['voidReturnType']['php.min']
+            $functions['voidReturnType']['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $functions['voidReturnType']['php.max']
+            $functions['voidReturnType']['php.max'],
         );
     }
 
@@ -151,7 +151,7 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.1.0alpha3',
-            $functions['B\test']['php.min']
+            $functions['B\test']['php.min'],
         );
     }
 
@@ -170,7 +170,7 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.1.0alpha1',
-            $functions['redirect']['php.min']
+            $functions['redirect']['php.min'],
         );
     }
 
@@ -191,15 +191,15 @@ final class ReturnTypeDeclarationSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.2.0alpha1',
-            $functions['Falsy\alwaysFalse']['php.min']
+            $functions['Falsy\alwaysFalse']['php.min'],
         );
         $this->assertEquals(
             '8.2.0alpha1',
-            $functions['Falsy\alwaysTrue']['php.min']
+            $functions['Falsy\alwaysTrue']['php.min'],
         );
         $this->assertEquals(
             '8.2.0alpha1',
-            $functions['Falsy\alwaysNull']['php.min']
+            $functions['Falsy\alwaysNull']['php.min'],
         );
     }
 }

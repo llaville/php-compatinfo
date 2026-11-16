@@ -50,11 +50,11 @@ final class MatchSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.0.0alpha3',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

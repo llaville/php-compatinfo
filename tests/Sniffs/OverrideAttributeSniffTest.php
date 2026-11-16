@@ -49,11 +49,11 @@ final class OverrideAttributeSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.3.0alpha3',  // due to native override attribute
-            $traits['T']['php.all']
+            $traits['T']['php.all'],
         );
         $this->assertEquals(
             '7.1.0',  // because attribute act as a comment
-            $traits['T']['php.min']
+            $traits['T']['php.min'],
         );
     }
 }

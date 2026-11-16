@@ -69,7 +69,7 @@ class DefaultLogger extends AbstractLogger
         string $name = 'DefaultLoggerChannel',
         string $level = LogLevel::INFO,
         ?object $handler = null,
-        array $processors = []
+        array $processors = [],
     ) {
         $this->destination = $stream;
         $this->channel = $name;
@@ -136,10 +136,10 @@ class DefaultLogger extends AbstractLogger
                 $this->channel,
                 strtoupper($record['level']),
                 $record['message'],
-                PHP_EOL
+                PHP_EOL,
             ),
             3,
-            $this->destination
+            $this->destination,
         );
     }
 

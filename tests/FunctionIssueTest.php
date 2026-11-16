@@ -47,15 +47,15 @@ final class FunctionIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $functions['foo']['php.min']
+            $functions['foo']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['foo']['php.max']
+            $functions['foo']['php.max'],
         );
         $this->assertTrue(
             $functions['foo']['optional'] ?? false,
-            'Expected optional foo function, none specified.'
+            'Expected optional foo function, none specified.',
         );
     }
 }

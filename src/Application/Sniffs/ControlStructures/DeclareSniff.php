@@ -39,7 +39,7 @@ final class DeclareSniff extends SniffAbstract
                 'ticks' => '4.0',
                 'encoding' => '5.3',
                 'strict_types' => '7.0',
-            ]
+            ],
         );
     }
 
@@ -65,7 +65,7 @@ final class DeclareSniff extends SniffAbstract
             $this->updateNodeElementRule(
                 $node,
                 $this->attributeKeyStore,
-                sprintf('CA%2d02', str_replace('.', '', $this->directives->all()[$key]))
+                sprintf('CA%2d02', str_replace('.', '', $this->directives->all()[$key])),
             );
         }
         return null;

@@ -71,7 +71,7 @@ final class RuleReporter extends Reporter implements FormatterInterface
                             $helpUri = str_replace(
                                 '%baseHelpUri%',
                                 SniffCollectionInterface::BASE_HELP_URI,
-                                $ruleDetails['helpUri']
+                                $ruleDetails['helpUri'],
                             );
                             $rules[$ruleId] = [
                                 'description' => $ruleDetails['fullDescription'],

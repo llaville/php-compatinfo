@@ -48,7 +48,7 @@ final class DeprecateDollarBraceStringInterpolationSniffTest extends SniffTestCa
 
         $this->assertEquals(
             '8.2.0alpha1',
-            $versions['php.min']
+            $versions['php.min'],
         );
     }
 }

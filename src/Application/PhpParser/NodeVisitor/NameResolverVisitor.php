@@ -92,19 +92,19 @@ final class NameResolverVisitor extends NameResolver
             $name = sprintf(
                 'closure-%d-%d',
                 $node->getAttribute('startLine', 0),
-                $node->getAttribute('endLine', 0)
+                $node->getAttribute('endLine', 0),
             );
         } elseif ($node instanceof Node\Expr\ArrowFunction) {
             $name = sprintf(
                 'fn-%d-%d',
                 $node->getAttribute('startLine', 0),
-                $node->getAttribute('endLine', 0)
+                $node->getAttribute('endLine', 0),
             );
         } elseif ($node instanceof Node\Stmt\Class_ && null === $node->name) {
             $name = sprintf(
                 'anonymous-class-%d-%d',
                 $node->getAttribute('startLine', 0),
-                $node->getAttribute('endLine', 0)
+                $node->getAttribute('endLine', 0),
             );
         } elseif (
             $node instanceof Node\Expr\Yield_
@@ -113,7 +113,7 @@ final class NameResolverVisitor extends NameResolver
             $name = sprintf(
                 'generator-%d-%d',
                 $node->getAttribute('startLine', 0),
-                $node->getAttribute('endLine', 0)
+                $node->getAttribute('endLine', 0),
             );
         } elseif ($node instanceof Node\Stmt\Namespace_) {
             $name = $node->name;

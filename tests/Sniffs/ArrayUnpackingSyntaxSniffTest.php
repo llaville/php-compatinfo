@@ -54,12 +54,12 @@ final class ArrayUnpackingSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.4.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -79,12 +79,12 @@ final class ArrayUnpackingSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.1.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

@@ -48,7 +48,7 @@ final class SensitiveParameterAttributeSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '8.2.0alpha1',  // due to native SensitiveParameter attribute
-            $functions['sensitiveParametersWithAttribute']['php.all']
+            $functions['sensitiveParametersWithAttribute']['php.all'],
         );
     }
 }

@@ -79,7 +79,7 @@ final class CompatibilityAnalyser extends AbstractSniffAnalyser
         SniffCollectionInterface $sniffCollection,
         ReferenceCollectionInterface $referenceCollection,
         PolyfillCollectionInterface $polyfillCollection,
-        EventDispatcherInterface $compatibilityEventDispatcher
+        EventDispatcherInterface $compatibilityEventDispatcher,
     ) {
         $this->references = $referenceCollection;
         $this->polyfillCollection = $polyfillCollection;
@@ -100,7 +100,7 @@ final class CompatibilityAnalyser extends AbstractSniffAnalyser
         ];
 
         $profiler->addCollector(
-            (new VersionDataCollector($keysAllowed))->setName(self::COLLECTOR_NAME)
+            (new VersionDataCollector($keysAllowed))->setName(self::COLLECTOR_NAME),
         );
 
         parent::__construct($profiler, $compatibilityEventDispatcher, $sniffCollection, self::PARENT_NODE_ATTRIBUTE, self::ANALYSER_NODE_ATTRIBUTE);

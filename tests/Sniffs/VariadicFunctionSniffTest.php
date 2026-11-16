@@ -47,31 +47,31 @@ final class VariadicFunctionSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         // variadic function in global namespace
         $this->assertEquals(
             '5.6.0',
-            $functions['variadic']['php.min']
+            $functions['variadic']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['variadic']['php.max']
+            $functions['variadic']['php.max'],
         );
 
         // variadic function in user namespace
         $this->assertEquals(
             '5.6.0',
-            $functions['N\variadic']['php.min']
+            $functions['N\variadic']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['N\variadic']['php.max']
+            $functions['N\variadic']['php.max'],
         );
     }
 
@@ -91,11 +91,11 @@ final class VariadicFunctionSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.6.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

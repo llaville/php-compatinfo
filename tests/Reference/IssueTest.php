@@ -54,12 +54,12 @@ final class IssueTest extends SniffTestCase
 
         $this->assertEquals(
             '5.1.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -78,12 +78,12 @@ final class IssueTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 
@@ -116,7 +116,7 @@ final class IssueTest extends SniffTestCase
             $this->assertArrayHasKey(
                 $e,
                 $extensions,
-                "Extension $e is not found in analysis results while it should be"
+                "Extension $e is not found in analysis results while it should be",
             );
         }
     }
@@ -138,19 +138,19 @@ final class IssueTest extends SniffTestCase
 
         $this->assertEquals(
             '0.1.0',
-            $extensions['zip']['ext.min']
+            $extensions['zip']['ext.min'],
         );
         $this->assertEquals(
             '',
-            $extensions['zip']['ext.max']
+            $extensions['zip']['ext.max'],
         );
         $this->assertEquals(
             '4.0.0',
-            $extensions['zip']['php.min']
+            $extensions['zip']['php.min'],
         );
         $this->assertEquals(
             '',
-            $extensions['zip']['php.max']
+            $extensions['zip']['php.max'],
         );
     }
 }

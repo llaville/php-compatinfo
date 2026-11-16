@@ -46,20 +46,20 @@ final class ArrayDereferencingSyntaxSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '5.4.0',
-            $namespaces['']['php.min']
+            $namespaces['']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['']['php.max']
+            $namespaces['']['php.max'],
         );
 
         $this->assertEquals(
             '5.4.0',
-            $namespaces['N']['php.min']
+            $namespaces['N']['php.min'],
         );
         $this->assertEquals(
             '',
-            $namespaces['N']['php.max']
+            $namespaces['N']['php.max'],
         );
     }
 }

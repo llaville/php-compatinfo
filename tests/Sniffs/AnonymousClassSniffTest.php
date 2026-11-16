@@ -48,12 +48,12 @@ final class AnonymousClassSniffTest extends SniffTestCase
 
         $this->assertEquals(
             '7.0.0alpha1',
-            $versions['php.min']
+            $versions['php.min'],
         );
 
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
     }
 }

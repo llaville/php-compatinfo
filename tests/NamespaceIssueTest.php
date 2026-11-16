@@ -48,11 +48,11 @@ final class NamespaceIssueTest extends TestCase
 
         $this->assertEquals(
             '5.0.0',
-            $functions['md5']['php.min']
+            $functions['md5']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['md5']['php.max']
+            $functions['md5']['php.max'],
         );
     }
 
@@ -72,20 +72,20 @@ final class NamespaceIssueTest extends TestCase
 
         $this->assertEquals(
             '4.0.0',
-            $versions['php.min']
+            $versions['php.min'],
         );
         $this->assertEquals(
             '',
-            $versions['php.max']
+            $versions['php.max'],
         );
 
         $this->assertEquals(
             '5.2.0',
-            $functions['json_encode']['php.min']
+            $functions['json_encode']['php.min'],
         );
         $this->assertEquals(
             '',
-            $functions['json_encode']['php.max']
+            $functions['json_encode']['php.max'],
         );
         $this->assertTrue($functions['json_encode']['optional']);
     }
