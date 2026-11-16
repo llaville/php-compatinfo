@@ -15,6 +15,7 @@ use Bartlett\CompatInfo\Application\Sniffs\SniffAbstract;
 use PhpParser\Node;
 
 use Generator;
+
 use function array_filter;
 use function array_slice;
 use function count;

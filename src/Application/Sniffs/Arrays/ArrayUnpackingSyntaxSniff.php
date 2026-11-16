@@ -16,6 +16,7 @@ use PhpParser\Node;
 use PhpParser\NodeFinder;
 
 use Generator;
+
 use function is_string;
 
 /**

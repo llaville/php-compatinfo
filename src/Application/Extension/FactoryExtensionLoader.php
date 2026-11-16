@@ -12,6 +12,7 @@ namespace Bartlett\CompatInfo\Application\Extension;
 
 use LogicException;
 use RuntimeException;
+
 use function array_keys;
 use function get_class;
 use function sprintf;

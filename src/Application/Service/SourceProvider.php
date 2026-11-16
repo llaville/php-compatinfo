@@ -17,6 +17,7 @@ use function pathinfo;
 use function realpath;
 use function str_starts_with;
 use function substr;
+
 use const PATH_SEPARATOR;
 
 /**

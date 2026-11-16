@@ -14,6 +14,7 @@ use Bartlett\CompatInfo\Application\Polyfills\PolyfillInterface;
 
 use ArrayIterator;
 use Traversable;
+
 use function in_array;
 use function is_array;
 use function iterator_count;

@@ -15,6 +15,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use function in_array;
 use function sprintf;
 use function sscanf;
+
 use const PHP_MAJOR_VERSION;
 use const PHP_MINOR_VERSION;
 

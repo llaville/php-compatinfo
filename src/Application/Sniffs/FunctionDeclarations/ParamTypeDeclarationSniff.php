@@ -16,6 +16,7 @@ use Bartlett\CompatInfo\Application\Sniffs\SniffAbstract;
 use PhpParser\Node;
 
 use Generator;
+
 use function sprintf;
 use function str_replace;
 use function strtolower;

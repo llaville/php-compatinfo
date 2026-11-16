@@ -18,8 +18,10 @@ use Bartlett\CompatInfo\Application\Query\QueryBusInterface;
 use Symfony\Component\Console\Input\ArrayInput;
 
 use Exception;
+
 use function reset;
 use function sprintf;
+
 use const PHP_MAJOR_VERSION;
 use const PHP_MINOR_VERSION;
 
