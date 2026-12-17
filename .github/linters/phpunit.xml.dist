@@ -3,30 +3,30 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.5/phpunit.xsd"
     backupGlobals="false"
-    bootstrap="tests/bootstrap.php"
+    bootstrap="../../tests/bootstrap.php"
     colors="true"
     stopOnError="false"
     stopOnFailure="false"
     stopOnIncomplete="false"
     stopOnRisky="false"
     stopOnSkipped="false"
-    cacheDirectory=".phpunit.cache"
+    cacheDirectory="../../.phpunit.cache"
     backupStaticProperties="false"
 >
     <coverage/>
     <testsuites>
         <testsuite name="parser">
-            <directory suffix="Test.php">tests/PhpParser/</directory>
+            <directory suffix="Test.php">../../tests/PhpParser/</directory>
         </testsuite>
         <testsuite name="reference">
-            <directory suffix="Test.php">tests/Reference/</directory>
+            <directory suffix="Test.php">../../tests/Reference/</directory>
         </testsuite>
         <testsuite name="sniffs">
-            <directory suffix="SniffTest.php">tests/Sniffs/</directory>
+            <directory suffix="SniffTest.php">../../tests/Sniffs/</directory>
         </testsuite>
         <testsuite name="features">
-            <file>tests/PhpFeaturesIssueTest.php</file>
-            <directory suffix="IssueTest.php">tests/PhpFeatures/</directory>
+            <file>../../tests/PhpFeaturesIssueTest.php</file>
+            <directory suffix="IssueTest.php">../../tests/PhpFeatures/</directory>
         </testsuite>
     </testsuites>
     <groups>
@@ -40,7 +40,7 @@
     </php>
     <source>
         <include>
-            <directory suffix=".php">src/</directory>
+            <directory suffix=".php">../../src/</directory>
         </include>
     </source>
 </phpunit>
