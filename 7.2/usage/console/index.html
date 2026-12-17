@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -621,38 +621,43 @@
 <p>[!TIP]</p>
 <p>the <code>db:new</code> command combines <code>db:create</code> and <code>db:init</code> actions.</p>
 </blockquote>
-<div class="highlight"><pre><span></span><code>phpCompatInfo version 7.2.6 DB version 6.31.0
+<div class="highlight"><pre><span></span><code>phpCompatInfo version 7.2.8 DB version 6.33.0
 
 Usage:
   command [options] [arguments]
 
 Options:
   -h, --help            Display help for the given command. When no command is given display help for the list command
-  -q, --quiet           Do not output any message
+      --silent          Do not output any message
+  -q, --quiet           Only errors are displayed. All other output is suppressed
   -V, --version         Display this application version
       --ansi|--no-ansi  Force (or disable --no-ansi) ANSI output
   -n, --no-interaction  Do not ask any interactive question
       --profile         Display timing and memory usage information
       --progress        Show progress bar
-      --output=OUTPUT   Affect output to produce results in different format [default: [&quot;console&quot;]] (multiple values allowed)
+      --output=OUTPUT   Affect output to produce results in different format [default: ["console"]] (multiple values allowed)
       --debug           Display debugging information
   -c, --config=CONFIG   Read configuration from PHP file
       --php=PHP         PHP feature version (format Major.Minor)
   -v|vv|vvv, --verbose  Increase the verbosity of messages: 1 for normal output, 2 for more verbose output and 3 for debug
 
 Available commands:
-  about         Shows short information about this package
+  about         Display information about this application
   completion    Dump the shell completion script
   diagnose      Diagnoses the system to identify common errors
+  doctor        Checks the current installation
   help          Display help for a command
   list          List commands
  analyser
   analyser:run  Analyse a data source to find out requirements
  db
+  db:build      Build JSON definition file(s) for an extension
   db:create     Create the database schema
   db:init       Load JSON file(s) into database
   db:list       List all references supported in the Database
   db:new        Create the database schema and load its contents from JSON files
+  db:polyfill   Add new Polyfill elements
+  db:release    Add new release
   db:show       Show details of a reference supported in the Database
  rule
   rule:list     Display list of Compatibility Analyser rules supported
@@ -687,6 +692,8 @@ Available commands:
       
         <footer class="md-footer">
   
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
@@ -712,10 +719,10 @@ Available commands:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.indexes", "navigation.top"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.indexes", "navigation.top", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

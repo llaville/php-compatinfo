@@ -3,7 +3,6 @@ digraph {
   node [fontname="Verdana" fontsize=8 shape="none" margin=0 fillcolor="#FEFECE" style="filled"]
   edge [fontname="Verdana" fontsize=8]
   subgraph cluster_0 {
-    graph [bgcolor="BurlyWood"]
     label = "Bartlett\\CompatInfo\\Application\\Event\\Dispatcher"
     "Bartlett\\CompatInfo\\Application\\Event\\Dispatcher\\EventDispatcher" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -107,7 +106,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_4 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Event"
     "Bartlett\\CompatInfo\\Application\\Event\\AfterAnalysisEvent" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">

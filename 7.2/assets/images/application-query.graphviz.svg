@@ -10,17 +10,17 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="Bisque" stroke="black" points="8,-193 8,-410 656,-410 656,-193 8,-193"/>
+<polygon fill="transparent" stroke="black" points="8,-193 8,-410 656,-410 656,-193 8,-193"/>
 <text text-anchor="middle" x="332" y="-394.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Query\Analyser\Compatibility</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
-<polygon fill="BurlyWood" stroke="black" points="676,-76 676,-271 1075,-271 1075,-76 676,-76"/>
+<polygon fill="transparent" stroke="black" points="676,-76 676,-271 1075,-271 1075,-76 676,-76"/>
 <text text-anchor="middle" x="875.5" y="-255.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Query</text>
 </g>
 <g id="clust3" class="cluster">
 <title>cluster_2</title>
-<polygon fill="Bisque" stroke="black" points="19.5,-8 19.5,-185 644.5,-185 644.5,-8 19.5,-8"/>
+<polygon fill="transparent" stroke="black" points="19.5,-8 19.5,-185 644.5,-185 644.5,-8 19.5,-8"/>
 <text text-anchor="middle" x="332" y="-169.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Query\Diagnose</text>
 </g>
 <!-- Bartlett\\CompatInfo\\Application\\Query\\Analyser\\Compatibility\\GetCompatibilityHandler -->

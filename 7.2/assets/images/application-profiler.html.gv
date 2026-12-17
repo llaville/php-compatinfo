@@ -2,10 +2,7 @@ digraph {
   graph [name="G" overlap="false" rankdir="TB" bgcolor="transparent"]
   node [fontname="Verdana" fontsize=8 shape="none" margin=0 fillcolor="#FEFECE" style="filled"]
   edge [fontname="Verdana" fontsize=8]
-  subgraph cluster_0 {
-    graph [bgcolor="BurlyWood"]
-    label = "Bartlett\\CompatInfo\\Application\\Profiler"
-    "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorInterface" [shape="none" label=<
+  "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorInterface" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
     <tr><td bgcolor="#eeeeee"><b>«interface»<br/>CollectorInterface</b></td></tr>
     <tr><td></td></tr>
@@ -17,7 +14,7 @@ digraph {
     <tr><td align="left">+ «abstract» hasCollector(name : string) : bool</td></tr>
 </table></td></tr>
 </table>>]
-    "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorTrait" [shape="none" label=<
+  "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorTrait" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
     <tr><td bgcolor="#eeeeee"><b><br/>CollectorTrait</b></td></tr>
     <tr><td></td></tr>
@@ -29,7 +26,7 @@ digraph {
     <tr><td align="left">+ hasCollector(name : string) : bool</td></tr>
 </table></td></tr>
 </table>>]
-    "Bartlett\\CompatInfo\\Application\\Profiler\\Profile" [shape="none" label=<
+  "Bartlett\\CompatInfo\\Application\\Profiler\\Profile" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
     <tr><td bgcolor="#eeeeee"><b><br/>Profile</b></td></tr>
     <tr><td></td></tr>
@@ -43,7 +40,7 @@ digraph {
     <tr><td align="left">+ hasCollector(name : string) : bool</td></tr>
 </table></td></tr>
 </table>>]
-    "Bartlett\\CompatInfo\\Application\\Profiler\\Profiler" [shape="none" label=<
+  "Bartlett\\CompatInfo\\Application\\Profiler\\Profiler" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
     <tr><td bgcolor="#eeeeee"><b><br/>Profiler</b></td></tr>
     <tr><td></td></tr>
@@ -58,7 +55,7 @@ digraph {
     <tr><td align="left">+ hasCollector(name : string) : bool</td></tr>
 </table></td></tr>
 </table>>]
-    "Bartlett\\CompatInfo\\Application\\Profiler\\ProfilerInterface" [shape="none" label=<
+  "Bartlett\\CompatInfo\\Application\\Profiler\\ProfilerInterface" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
     <tr><td bgcolor="#eeeeee"><b>«interface»<br/>ProfilerInterface</b></td></tr>
     <tr><td></td></tr>
@@ -67,7 +64,6 @@ digraph {
     <tr><td align="left">+ «abstract» collect() : Bartlett\\CompatInfo\\Application\\Profiler\\Profile</td></tr>
 </table></td></tr>
 </table>>]
-  }
   "Bartlett\\CompatInfo\\Application\\Profiler\\Profile" -> "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorInterface" [arrowhead="empty" style="dashed"]
   "Bartlett\\CompatInfo\\Application\\Profiler\\ProfilerInterface" -> "Bartlett\\CompatInfo\\Application\\Profiler\\CollectorInterface" [arrowhead="empty" style="dashed"]
   "Bartlett\\CompatInfo\\Application\\Profiler\\Profiler" -> "Bartlett\\CompatInfo\\Application\\Profiler\\ProfilerInterface" [arrowhead="empty" style="dashed"]

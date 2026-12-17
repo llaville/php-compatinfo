@@ -3,7 +3,6 @@ digraph {
   node [fontname="Verdana" fontsize=8 shape="none" margin=0 fillcolor="#FEFECE" style="filled"]
   edge [fontname="Verdana" fontsize=8]
   subgraph cluster_0 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Arrays"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Arrays\\ArrayDereferencingSyntaxSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -32,7 +31,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_1 {
-    graph [bgcolor="BurlyWood"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\SniffAbstract" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -146,7 +144,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_4 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Classes"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Classes\\AnonymousClassSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -226,7 +223,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_5 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Constants"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Constants\\ClassConstantSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -291,7 +287,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_6 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\ControlStructures"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\ControlStructures\\DeclareSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -317,7 +312,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_7 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Expressions"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Expressions\\ClassExprSyntaxSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -366,7 +360,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_8 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\FunctionCalls"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\FunctionCalls\\SameSiteCookieSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -382,7 +375,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_9 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\FunctionDeclarations"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\FunctionDeclarations\\ClosureSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -423,7 +415,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_10 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Generators"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Generators\\GeneratorSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -440,7 +431,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_11 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Keywords"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Keywords\\ReservedSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -454,7 +444,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_12 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Numbers"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Numbers\\BinaryNumberFormatSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -471,7 +460,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_13 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\Operators"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\Operators\\CombinedComparisonOperatorSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -523,7 +511,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_14 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\TextProcessing"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\TextProcessing\\CryptStringSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">
@@ -540,7 +527,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_15 {
-    graph [bgcolor="Bisque"]
     label = "Bartlett\\CompatInfo\\Application\\Sniffs\\UseDeclarations"
     "Bartlett\\CompatInfo\\Application\\Sniffs\\UseDeclarations\\UseConstFunctionSniff" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">

@@ -10,7 +10,7 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="Bisque" stroke="black" points="414,-779 414,-931 827,-931 827,-779 414,-779"/>
+<polygon fill="transparent" stroke="black" points="414,-779 414,-931 827,-931 827,-779 414,-779"/>
 <text text-anchor="middle" x="620.5" y="-915.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\PhpParser\Node\Name</text>
 </g>
 <g id="clust2" class="cluster">
@@ -35,7 +35,7 @@
 </g>
 <g id="clust6" class="cluster">
 <title>cluster_5</title>
-<polygon fill="Bisque" stroke="black" points="1253,-8 1253,-367 2183,-367 2183,-8 1253,-8"/>
+<polygon fill="transparent" stroke="black" points="1253,-8 1253,-367 2183,-367 2183,-8 1253,-8"/>
 <text text-anchor="middle" x="1718" y="-351.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\PhpParser\NodeVisitor</text>
 </g>
 <g id="clust7" class="cluster">
@@ -45,7 +45,7 @@
 </g>
 <g id="clust8" class="cluster">
 <title>cluster_7</title>
-<polygon fill="BurlyWood" stroke="black" points="8,-962 8,-1061 1233,-1061 1233,-962 8,-962"/>
+<polygon fill="transparent" stroke="black" points="8,-962 8,-1061 1233,-1061 1233,-962 8,-962"/>
 <text text-anchor="middle" x="620.5" y="-1045.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\PhpParser</text>
 </g>
 <!-- Bartlett\\CompatInfo\\Application\\PhpParser\\Node\\Name\\ClassFullyQualified -->

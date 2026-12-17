@@ -10,7 +10,7 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="BurlyWood" stroke="black" points="8,-8 8,-1090 1842,-1090 1842,-8 8,-8"/>
+<polygon fill="transparent" stroke="black" points="8,-8 8,-1090 1842,-1090 1842,-8 8,-8"/>
 <text text-anchor="middle" x="925" y="-1074.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Analyser</text>
 </g>
 <g id="clust2" class="cluster">

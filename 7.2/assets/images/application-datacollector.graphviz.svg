@@ -25,7 +25,7 @@
 </g>
 <g id="clust4" class="cluster">
 <title>cluster_3</title>
-<polygon fill="BurlyWood" stroke="black" points="723,-291 723,-1167 1228,-1167 1228,-291 723,-291"/>
+<polygon fill="transparent" stroke="black" points="723,-291 723,-1167 1228,-1167 1228,-291 723,-291"/>
 <text text-anchor="middle" x="975.5" y="-1151.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\DataCollector</text>
 </g>
 <g id="clust5" class="cluster">

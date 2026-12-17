@@ -10,7 +10,7 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="BurlyWood" stroke="black" points="8,-1472.45 8,-1571.45 1059,-1571.45 1059,-1472.45 8,-1472.45"/>
+<polygon fill="transparent" stroke="black" points="8,-1472.45 8,-1571.45 1059,-1571.45 1059,-1472.45 8,-1472.45"/>
 <text text-anchor="middle" x="533.5" y="-1556.25" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Event\Dispatcher</text>
 </g>
 <g id="clust2" class="cluster">
@@ -30,7 +30,7 @@
 </g>
 <g id="clust5" class="cluster">
 <title>cluster_4</title>
-<polygon fill="Bisque" stroke="black" points="295.5,-17.45 295.5,-1464.45 771.5,-1464.45 771.5,-17.45 295.5,-17.45"/>
+<polygon fill="transparent" stroke="black" points="295.5,-17.45 295.5,-1464.45 771.5,-1464.45 771.5,-17.45 295.5,-17.45"/>
 <text text-anchor="middle" x="533.5" y="-1449.25" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Event</text>
 </g>
 <g id="clust6" class="cluster">

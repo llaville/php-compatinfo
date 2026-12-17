@@ -10,7 +10,7 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="Bisque" stroke="black" points="8,-251 8,-428 1180.5,-428 1180.5,-251 8,-251"/>
+<polygon fill="transparent" stroke="black" points="8,-251 8,-428 1180.5,-428 1180.5,-251 8,-251"/>
 <text text-anchor="middle" x="594.25" y="-412.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Presentation\Console\Command</text>
 </g>
 <g id="clust2" class="cluster">
@@ -20,7 +20,7 @@
 </g>
 <g id="clust3" class="cluster">
 <title>cluster_2</title>
-<polygon fill="Bisque" stroke="black" points="125,-718 125,-793 485,-793 485,-718 125,-718"/>
+<polygon fill="transparent" stroke="black" points="125,-718 125,-793 485,-793 485,-718 125,-718"/>
 <text text-anchor="middle" x="305" y="-777.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Presentation\Console\Input</text>
 </g>
 <g id="clust4" class="cluster">
@@ -35,7 +35,7 @@
 </g>
 <g id="clust6" class="cluster">
 <title>cluster_5</title>
-<polygon fill="Bisque" stroke="black" points="119,-2875 119,-2950 491,-2950 491,-2875 119,-2875"/>
+<polygon fill="transparent" stroke="black" points="119,-2875 119,-2950 491,-2950 491,-2875 119,-2875"/>
 <text text-anchor="middle" x="305" y="-2934.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Presentation\Console\Output</text>
 </g>
 <g id="clust7" class="cluster">
@@ -45,7 +45,7 @@
 </g>
 <g id="clust8" class="cluster">
 <title>cluster_7</title>
-<polygon fill="BurlyWood" stroke="black" points="654,-1433 654,-1884 2079,-1884 2079,-1433 654,-1433"/>
+<polygon fill="transparent" stroke="black" points="654,-1433 654,-1884 2079,-1884 2079,-1433 654,-1433"/>
 <text text-anchor="middle" x="1366.5" y="-1868.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Presentation\Console</text>
 </g>
 <g id="clust9" class="cluster">

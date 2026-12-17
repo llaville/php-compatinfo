@@ -10,12 +10,12 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="Bisque" stroke="black" points="8,-1430 8,-1853 1362,-1853 1362,-1430 8,-1430"/>
+<polygon fill="transparent" stroke="black" points="8,-1430 8,-1853 1362,-1853 1362,-1430 8,-1430"/>
 <text text-anchor="middle" x="685" y="-1837.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Extension\Reporter</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
-<polygon fill="BurlyWood" stroke="black" points="913,-783 913,-1422 1960,-1422 1960,-783 913,-783"/>
+<polygon fill="transparent" stroke="black" points="913,-783 913,-1422 1960,-1422 1960,-783 913,-783"/>
 <text text-anchor="middle" x="1436.5" y="-1406.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Extension</text>
 </g>
 <g id="clust3" class="cluster">

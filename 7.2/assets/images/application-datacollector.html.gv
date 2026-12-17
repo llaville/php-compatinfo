@@ -168,7 +168,6 @@ digraph {
 </table>>]
   }
   subgraph cluster_3 {
-    graph [bgcolor="BurlyWood"]
     label = "Bartlett\\CompatInfo\\Application\\DataCollector"
     "Bartlett\\CompatInfo\\Application\\DataCollector\\ErrorHandler" [shape="none" label=<
 <table cellspacing="0" border="0" cellborder="1">

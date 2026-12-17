@@ -10,12 +10,12 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="Bisque" stroke="black" points="269.5,-3599 269.5,-3828 611.5,-3828 611.5,-3599 269.5,-3599"/>
+<polygon fill="transparent" stroke="black" points="269.5,-3599 269.5,-3828 611.5,-3828 611.5,-3599 269.5,-3599"/>
 <text text-anchor="middle" x="440.5" y="-3812.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Arrays</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
-<polygon fill="BurlyWood" stroke="black" points="893,-1675 893,-2060 1825,-2060 1825,-1675 893,-1675"/>
+<polygon fill="transparent" stroke="black" points="893,-1675 893,-2060 1825,-2060 1825,-1675 893,-1675"/>
 <text text-anchor="middle" x="1359" y="-2044.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs</text>
 </g>
 <g id="clust3" class="cluster">
@@ -30,62 +30,62 @@
 </g>
 <g id="clust5" class="cluster">
 <title>cluster_4</title>
-<polygon fill="Bisque" stroke="black" points="266.5,-2809 266.5,-3465 615.5,-3465 615.5,-2809 266.5,-2809"/>
+<polygon fill="transparent" stroke="black" points="266.5,-2809 266.5,-3465 615.5,-3465 615.5,-2809 266.5,-2809"/>
 <text text-anchor="middle" x="441" y="-3449.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Classes</text>
 </g>
 <g id="clust6" class="cluster">
 <title>cluster_5</title>
-<polygon fill="Bisque" stroke="black" points="257.5,-2281 257.5,-2801 624.5,-2801 624.5,-2281 257.5,-2281"/>
+<polygon fill="transparent" stroke="black" points="257.5,-2281 257.5,-2801 624.5,-2801 624.5,-2281 257.5,-2281"/>
 <text text-anchor="middle" x="441" y="-2785.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Constants</text>
 </g>
 <g id="clust7" class="cluster">
 <title>cluster_6</title>
-<polygon fill="Bisque" stroke="black" points="228.5,-2064 228.5,-2273 653.5,-2273 653.5,-2064 228.5,-2064"/>
+<polygon fill="transparent" stroke="black" points="228.5,-2064 228.5,-2273 653.5,-2273 653.5,-2064 228.5,-2064"/>
 <text text-anchor="middle" x="441" y="-2257.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\ControlStructures</text>
 </g>
 <g id="clust8" class="cluster">
 <title>cluster_7</title>
-<polygon fill="Bisque" stroke="black" points="8,-1666 8,-2056 873,-2056 873,-1666 8,-1666"/>
+<polygon fill="transparent" stroke="black" points="8,-1666 8,-2056 873,-2056 873,-1666 8,-1666"/>
 <text text-anchor="middle" x="440.5" y="-2040.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Expressions</text>
 </g>
 <g id="clust9" class="cluster">
 <title>cluster_8</title>
-<polygon fill="Bisque" stroke="black" points="244.5,-1540 244.5,-1658 637.5,-1658 637.5,-1540 244.5,-1540"/>
+<polygon fill="transparent" stroke="black" points="244.5,-1540 244.5,-1658 637.5,-1658 637.5,-1540 244.5,-1540"/>
 <text text-anchor="middle" x="441" y="-1642.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\FunctionCalls</text>
 </g>
 <g id="clust10" class="cluster">
 <title>cluster_9</title>
-<polygon fill="Bisque" stroke="black" points="217,-1186 217,-1532 665,-1532 665,-1186 217,-1186"/>
+<polygon fill="transparent" stroke="black" points="217,-1186 217,-1532 665,-1532 665,-1186 217,-1186"/>
 <text text-anchor="middle" x="441" y="-1516.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\FunctionDeclarations</text>
 </g>
 <g id="clust11" class="cluster">
 <title>cluster_10</title>
-<polygon fill="Bisque" stroke="black" points="253.5,-1047 253.5,-1178 628.5,-1178 628.5,-1047 253.5,-1047"/>
+<polygon fill="transparent" stroke="black" points="253.5,-1047 253.5,-1178 628.5,-1178 628.5,-1047 253.5,-1047"/>
 <text text-anchor="middle" x="441" y="-1162.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Generators</text>
 </g>
 <g id="clust12" class="cluster">
 <title>cluster_11</title>
-<polygon fill="Bisque" stroke="black" points="258,-926 258,-1039 623,-1039 623,-926 258,-926"/>
+<polygon fill="transparent" stroke="black" points="258,-926 258,-1039 623,-1039 623,-926 258,-926"/>
 <text text-anchor="middle" x="440.5" y="-1023.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Keywords</text>
 </g>
 <g id="clust13" class="cluster">
 <title>cluster_12</title>
-<polygon fill="Bisque" stroke="black" points="260.5,-787 260.5,-918 621.5,-918 621.5,-787 260.5,-787"/>
+<polygon fill="transparent" stroke="black" points="260.5,-787 260.5,-918 621.5,-918 621.5,-787 260.5,-787"/>
 <text text-anchor="middle" x="441" y="-902.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Numbers</text>
 </g>
 <g id="clust14" class="cluster">
 <title>cluster_13</title>
-<polygon fill="Bisque" stroke="black" points="257.5,-370 257.5,-779 624.5,-779 624.5,-370 257.5,-370"/>
+<polygon fill="transparent" stroke="black" points="257.5,-370 257.5,-779 624.5,-779 624.5,-370 257.5,-370"/>
 <text text-anchor="middle" x="441" y="-763.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\Operators</text>
 </g>
 <g id="clust15" class="cluster">
 <title>cluster_14</title>
-<polygon fill="Bisque" stroke="black" points="238.5,-231 238.5,-362 642.5,-362 642.5,-231 238.5,-231"/>
+<polygon fill="transparent" stroke="black" points="238.5,-231 238.5,-362 642.5,-362 642.5,-231 238.5,-231"/>
 <text text-anchor="middle" x="440.5" y="-346.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\TextProcessing</text>
 </g>
 <g id="clust16" class="cluster">
 <title>cluster_15</title>
-<polygon fill="Bisque" stroke="black" points="234.5,-8 234.5,-223 647.5,-223 647.5,-8 234.5,-8"/>
+<polygon fill="transparent" stroke="black" points="234.5,-8 234.5,-223 647.5,-223 647.5,-8 234.5,-8"/>
 <text text-anchor="middle" x="441" y="-207.8" font-family="Times,serif" font-size="14.00">Bartlett\CompatInfo\Application\Sniffs\UseDeclarations</text>
 </g>
 <g id="clust17" class="cluster">
