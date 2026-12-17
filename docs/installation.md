@@ -15,6 +15,7 @@
 * ext-json
 * ext-pcre (required by: bartlett/php-compatinfo-db)
 * ext-pdo (required by: bartlett/php-compatinfo-db)
+* ext-phar (required by: bartlett/php-compatinfo-db)
 * ext-spl
 * PHPUnit 12.5 or greater (if you want to run unit tests)
 
