@@ -6,3 +6,4 @@ exclude:
     - tests/fixtures
     - vendor
 warning: false
+cache-adapter: "never"
