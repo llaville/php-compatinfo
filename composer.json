@@ -14,7 +14,7 @@
         "ext-json": "*",
         "ext-pcre": "*",
         "ext-spl": "*",
-        "bartlett/php-compatinfo-db": "^6.31",
+        "bartlett/php-compatinfo-db": ">= 6.31 < 6.34",
         "bartlett/sarif-php-sdk": "^2.1",
         "composer-runtime-api": "^2.1",
         "doctrine/collections": "^2.1",
