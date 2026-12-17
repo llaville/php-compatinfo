@@ -11,7 +11,7 @@
 
 ## Requirements
 
-* PHP 8.1 until 8.5
+* PHP 8.3 or greater
 * ext-json
 * ext-pcre (required by: bartlett/php-compatinfo-db)
 * ext-pdo (required by: bartlett/php-compatinfo-db)
@@ -29,7 +29,7 @@ The preferred method of installation is to use the CompatInfo PHAR version which
 Retrieve official image with [Docker][docker]
 
 ```shell
-docker pull ghcr.io/llaville/php-compatinfo:v7.2
+docker pull ghcr.io/llaville/php-compatinfo:v7.3
 or
 docker pull ghcr.io/llaville/php-compatinfo:v7
 or
