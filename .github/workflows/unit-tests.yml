@@ -15,6 +15,11 @@ on:
                 required: false
                 default: "--prefer-dist --no-scripts"
                 type: string
+            phpunit-configuration:
+                description: "PHPUnit configuration file"
+                required: false
+                default: "phpunit.xml.dist"
+                type: "string"
 
 permissions:
     contents: read
@@ -69,4 +74,4 @@ jobs:
 
             -   # https://github.com/sebastianbergmann/phpunit
                 name: Unit tests with PHPUnit
-                run: phpunit --display-all-issues --exclude-group not_implemented --do-not-cache-result --no-progress
+                run: phpunit --display-all-issues --exclude-group not_implemented --do-not-cache-result --no-progress --configuration .github/linters/${{ inputs.phpunit-configuration }}
