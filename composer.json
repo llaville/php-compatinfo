@@ -10,11 +10,11 @@
         "issues": "https://github.com/llaville/php-compatinfo/issues"
     },
     "require": {
-        "php": "8.1 - 8.5",
+        "php": "8.2 - 8.6",
         "ext-json": "*",
         "ext-pcre": "*",
         "ext-spl": "*",
-        "bartlett/php-compatinfo-db": ">= 6.31 < 6.34",
+        "bartlett/php-compatinfo-db": ">= 6.31",
         "bartlett/sarif-php-sdk": "^2.1",
         "composer-runtime-api": "^2.1",
         "doctrine/collections": "^2.1",
