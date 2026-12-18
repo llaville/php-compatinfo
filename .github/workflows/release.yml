@@ -96,7 +96,7 @@ jobs:
             -   # https://getcomposer.org/doc/06-config.md#platform
                 name: Setup Composer Platform
                 run: |
-                    composer config platform.php 8.1
+                    composer config platform.php 8.2
 
             -   # https://github.com/ramsey/composer-install
                 name: Install Composer dependencies
