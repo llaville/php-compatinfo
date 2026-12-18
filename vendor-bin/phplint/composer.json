@@ -1,5 +1,6 @@
 {
     "require-dev": {
-        "overtrue/phplint": "^9.8"
+        "overtrue/phplint": "^9.8",
+        "fidry/cpu-core-counter": "^1.5"
     }
 }
