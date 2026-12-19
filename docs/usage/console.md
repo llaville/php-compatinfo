@@ -6,7 +6,7 @@
 > the `db:new` command combines `db:create` and `db:init` actions.
 
 ```text
-phpCompatInfo version 7.2.8 DB version 6.33.0
+phpCompatInfo version 7.2.9 DB version 6.35.0
 
 Usage:
   command [options] [arguments]

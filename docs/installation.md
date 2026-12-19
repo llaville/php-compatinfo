@@ -11,13 +11,13 @@
 
 ## Requirements
 
-* PHP 8.1 until 8.5
+* PHP 8.2 until 8.6
 * ext-json
 * ext-pcre (required by: bartlett/php-compatinfo-db)
 * ext-pdo (required by: bartlett/php-compatinfo-db)
 * ext-phar (required by: bartlett/php-compatinfo-db)
 * ext-spl
-* PHPUnit 12.5 or greater (if you want to run unit tests)
+* PHPUnit 11.5 or greater (if you want to run unit tests)
 
 ## PHAR
 
