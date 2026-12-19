@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -49,7 +49,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -617,8 +617,9 @@
 
 <!-- markdownlint-disable MD013 -->
 <h1 id="docker-cli">Docker CLI</h1>
-<p><strong>IMPORTANT</strong> : Docker image with <code>latest</code> tag use the PHP 8.5 runtime !</p>
 <blockquote>
+<p>[!IMPORTANT]
+Docker image use the PHP 8.6 runtime !</p>
 <p>Please mount your system temporary folder to <code>/home/appuser/.cache/bartlett</code> in the container.</p>
 <p><strong>NOTE</strong>: On most Linux distribution, it should be <code>/tmp</code></p>
 <p>Don't forget to also mount your source code to <code>/app</code> folder (i.e) in the container and make it as the current working directory</p>
